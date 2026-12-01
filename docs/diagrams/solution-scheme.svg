@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1520" viewBox="0 0 1200 1520"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#355563"/></marker></defs><rect width="1200" height="1520" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#18343f} .box{fill:#f3f7f8;stroke:#355563;stroke-width:2} .arrow{fill:none;stroke:#355563;stroke-width:2;marker-end:url(#arrow)}</style>
+<text x="600" y="46" text-anchor="middle" font-size="30">Точная доставка. Схема решения</text>
+<text x="600" y="82" text-anchor="middle" font-size="20">Этап в. Поставки и маршруты</text>
+<path class="box" d="M125 115H795L765 205H95Z"/>
+<text x="445" y="150" text-anchor="middle" font-size="23">Запасы, заказы, машины, тарифы, окна</text>
+<text x="445" y="180" text-anchor="middle" font-size="23">Дорожные сценарии и параметры поиска</text>
+<path class="arrow" d="M430 205V245"/>
+<path class="box" d="M430 245L675 325L430 405L185 325Z"/>
+<text x="430" y="310" text-anchor="middle" font-size="21">Данные корректны?</text>
+<text x="430" y="340" text-anchor="middle" font-size="21">Есть разбиение по машинам?</text>
+<path class="arrow" d="M675 325H835"/>
+<text x="745" y="307" text-anchor="middle" font-size="19">Нет</text>
+<rect class="box" x="845" y="275" width="300" height="100" rx="30"/>
+<text x="995" y="315" text-anchor="middle" font-size="22">Причина отказа</text>
+<text x="995" y="345" text-anchor="middle" font-size="22">Завершение</text>
+<path class="arrow" d="M430 405V460"/>
+<text x="462" y="439" text-anchor="middle" font-size="19">Да</text>
+<rect class="box" x="95" y="460" width="670" height="90" rx="4"/>
+<text x="430" y="496" text-anchor="middle" font-size="23">Транспортный симплекс-метод</text>
+<text x="430" y="526" text-anchor="middle" font-size="23">Минимизация стоимости поставок</text>
+<path class="arrow" d="M430 550V563 M430 605V620"/>
+<text x="440" y="592" text-anchor="middle" font-size="19">Объёмы x, стоимость поставок</text>
+<rect class="box" x="95" y="620" width="670" height="90" rx="4"/>
+<text x="430" y="656" text-anchor="middle" font-size="23">Время готовности каждого депо</text>
+<text x="430" y="686" text-anchor="middle" font-size="23">Допустимые начальные рейсы</text>
+<path class="arrow" d="M430 710V722 M430 763V780"/>
+<text x="440" y="751" text-anchor="middle" font-size="19">Готовность r, начальные рейсы R⁰</text>
+<rect class="box" x="95" y="780" width="670" height="105" rx="4"/>
+<text x="430" y="816" text-anchor="middle" font-size="23">Имитация отжига</text>
+<text x="430" y="846" text-anchor="middle" font-size="23">Изменение порядка и состава рейсов</text>
+<rect class="box" x="845" y="760" width="300" height="145" rx="4"/>
+<text x="995" y="794" text-anchor="middle" font-size="19">Общие данные</text>
+<text x="995" y="824" text-anchor="middle" font-size="19">Окна и вместимость</text>
+<text x="995" y="854" text-anchor="middle" font-size="19">Сценарии и цены</text>
+<text x="995" y="884" text-anchor="middle" font-size="19">Зерно и бюджет</text>
+<path class="arrow" d="M845 830H765"/>
+<path class="arrow" d="M430 885V945"/>
+<rect class="box" x="95" y="945" width="670" height="90" rx="4"/>
+<text x="430" y="981" text-anchor="middle" font-size="23">Лучший найденный план</text>
+<text x="430" y="1011" text-anchor="middle" font-size="23">Проверка ограничений и стоимости</text>
+<rect class="box" x="845" y="945" width="300" height="90" rx="4"/>
+<text x="995" y="980" text-anchor="middle" font-size="20">План игрока</text>
+<text x="995" y="1010" text-anchor="middle" font-size="20">Та же модель затрат</text>
+<path class="arrow" d="M845 990H765"/>
+<path class="arrow" d="M430 1035V1105"/>
+<path class="box" d="M125 1105H795L765 1225H95Z"/>
+<text x="445" y="1140" text-anchor="middle" font-size="23">Рейсы и поставки, стоимость по сценариям</text>
+<text x="445" y="1170" text-anchor="middle" font-size="23">Ожидание затрат и сравнение с бюджетом</text>
+<text x="445" y="1200" text-anchor="middle" font-size="23">Разбор решения игрока</text>
+<path class="arrow" d="M430 1225V1270"/>
+<rect class="box" x="280" y="1270" width="300" height="65" rx="32"/>
+<text x="430" y="1311" text-anchor="middle" font-size="23">Завершение</text>
+<text x="95" y="1390" text-anchor="start" font-size="20">Первый метод оптимален только для стоимости поставок.</text>
+<text x="95" y="1423" text-anchor="start" font-size="20">Отжиг возвращает лучший найденный допустимый план рейсов.</text>
+<text x="95" y="1456" text-anchor="start" font-size="20">Совместный глобальный оптимум последовательная схема не гарантирует.</text>
+</svg>
