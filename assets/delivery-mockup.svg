@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+<title id="title">Макет поставок в игре Точная доставка</title><desc id="desc">Два склада с запасами 8 и 6, два депо со спросом 7 и 7. Матрица объёмов 1, 7, 6, 0. Стоимость 89.</desc>
+<defs><style>@font-face{font-family:Golos;src:url('golos.ttf')}text{font-family:Golos,sans-serif;fill:#162d39}.route-n{fill:#fff}.small{font-size:13px;fill:#526573}.label{font-size:15px;font-weight:600}.number{font-size:26px;font-weight:600}.route{fill:none;stroke-width:4;stroke-linecap:round}</style><pattern id="blocks" width="96" height="88" patternUnits="userSpaceOnUse"><rect x="10" y="10" width="68" height="60" rx="8" fill="#dfe8e8"/><path d="M88 0V88M0 80H96" stroke="#fff" stroke-width="12"/></pattern></defs>
+<rect width="1120" height="680" rx="12" fill="#f4f6f7"/>
+<path d="M0 12Q0 0 12 0H1108Q1120 0 1120 12V76H0Z" fill="#162d39"/>
+<text x="28" y="45" style="fill:#eef5f7;font-size:22px;font-weight:600">Точная доставка</text><text x="300" y="44" style="fill:#b7cbd3;font-size:14px">Смена 1</text><text x="690" y="44" style="fill:#8ce3d9;font-size:14px">01 Поставки</text><text x="850" y="44" style="fill:#b7cbd3;font-size:14px">02 Рейсы</text><text x="988" y="44" style="fill:#b7cbd3;font-size:14px">03 Итоги</text>
+<text x="28" y="116" class="label">Обеспечь оба района товаром</text><text x="28" y="141" class="small">Перенеси груз по циклу и сохрани баланс.</text>
+<rect x="24" y="166" width="644" height="416" rx="8" fill="url(#blocks)"/>
+<path d="M405 166Q365 270 440 330T465 582" stroke="#b8d9df" stroke-width="36" fill="none"/>
+<path d="M145 256L280 256L280 297L528 297" class="route" stroke="#b55328"/><path d="M145 256L212 256L212 486L528 486" class="route" stroke="#ae7755" stroke-dasharray="8 7"/><path d="M145 478L340 478L340 297L528 297" class="route" stroke="#49958e" stroke-dasharray="8 7"/><path d="M145 478L405 478L405 486L528 486" class="route" stroke="#277b77"/>
+<g fill="#fff" stroke="#cad4da"><rect x="56" y="190" width="156" height="90" rx="8"/><rect x="56" y="410" width="156" height="90" rx="8"/><rect x="492" y="232" width="148" height="90" rx="8"/><rect x="492" y="422" width="148" height="90" rx="8"/></g>
+<text x="72" y="218" class="label">Склад А</text><text x="72" y="252" class="number">8</text><text x="102" y="250" class="small">ед. в запасе</text>
+<text x="72" y="438" class="label">Склад Б</text><text x="72" y="472" class="number">6</text><text x="102" y="470" class="small">ед. в запасе</text>
+<text x="508" y="260" class="label">Депо 1</text><text x="508" y="294" class="number">7 / 7</text>
+<text x="508" y="450" class="label">Депо 2</text><text x="508" y="484" class="number">7 / 7</text>
+<g fill="#162d39"><rect x="287" y="244" width="42" height="28" rx="6"/><rect x="207" y="354" width="42" height="28" rx="6"/><rect x="328" y="366" width="42" height="28" rx="6"/><rect x="400" y="466" width="42" height="28" rx="6"/></g>
+<g style="fill:#fff;font-size:15px;font-weight:600;text-anchor:middle"><text class="route-n" x="308" y="264">1</text><text class="route-n" x="228" y="374">7</text><text class="route-n" x="349" y="386">6</text><text class="route-n" x="421" y="486">0</text></g>
+<rect x="692" y="98" width="400" height="484" fill="#fff" stroke="#cad4da" rx="8"/>
+<text x="716" y="132" class="label">План поставок</text><text x="716" y="158" class="small">В клетке объём, под ним тариф за единицу</text>
+<text x="843" y="202" class="small">Депо 1</text><text x="981" y="202" class="small">Депо 2</text>
+<text x="716" y="249" class="label">Склад А</text><text x="716" y="328" class="label">Склад Б</text>
+<g fill="#edf4f3"><rect x="822" y="216" width="110" height="64" rx="6"/><rect x="960" y="295" width="110" height="64" rx="6"/></g><g fill="#fbefe6"><rect x="960" y="216" width="110" height="64" rx="6"/><rect x="822" y="295" width="110" height="64" rx="6"/></g>
+<text x="840" y="244" class="label">1   +</text><text x="840" y="267" class="small">4 за ед.</text><text x="978" y="244" class="label">7   −</text><text x="978" y="267" class="small">7 за ед.</text><text x="840" y="323" class="label">6   −</text><text x="840" y="346" class="small">6 за ед.</text><text x="978" y="323" class="label">0   +</text><text x="978" y="346" class="small">3 за ед.</text>
+<path d="M716 382H1068" stroke="#cad4da"/><text x="716" y="410" class="small">Сейчас</text><text x="990" y="414" class="number">89</text><text x="716" y="448" class="small">Перенос по циклу</text><rect x="936" y="426" width="130" height="38" rx="6" fill="#f4f6f7" stroke="#cad4da"/><text x="952" y="452" class="label">−       6       +</text>
+<rect x="716" y="486" width="352" height="52" rx="8" fill="#162d39"/><text x="892" y="518" text-anchor="middle" style="fill:#fff;font-size:15px">Проверить перенос</text><text x="716" y="562" class="small">Баланс сохранён. Объёмы неотрицательны.</text>
+<text x="28" y="622" class="label">Цель урока</text><text x="28" y="649" class="small">Найди допустимый перенос, который уменьшает стоимость поставок.</text><text x="1092" y="649" text-anchor="end" class="small">Макет интерфейса</text>
+</svg>
