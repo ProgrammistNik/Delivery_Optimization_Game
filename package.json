@@ -1,0 +1,14 @@
+{
+  "name": "delivery-optimization-game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine.test.js",
+    "test:browser": "node tests/browser.mjs",
+    "serve": "python3 -m http.server 4173 --directory site"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

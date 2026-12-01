@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102833">
+<meta name="description" content="Три уровня арканоида. Играйте мышью, клавиатурой или касанием прямо в браузере.">
+<title>Отскок · Браузерная мини-игра</title>
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="game.css">
+</head>
+<body class="arcade">
+<header class="game-header"><a href="../">← К проекту</a><span>Браузерная мини-игра</span><button id="sound" class="quiet" aria-pressed="false">Звук выключен</button></header>
+<main class="game-layout">
+<section class="game-main" aria-labelledby="game-title">
+<div class="game-heading"><div><p class="eyebrow">Три уровня. Один мяч.</p><h1 id="game-title">Отскок</h1></div><div class="best">Личный рекорд<strong id="best">0</strong></div></div>
+<div class="scorebar"><div>Уровень<strong id="level">1 / 3</strong></div><div>Очки<strong id="score">0</strong></div><div>Попытки<strong id="lives">3</strong></div><div>Блоки<strong id="remaining">40</strong></div></div>
+<div class="board" id="board">
+<canvas id="game" width="900" height="610" tabindex="0" aria-label="Поле арканоида. Двигайте платформу стрелками или A и D. Пробел запускает мяч, P ставит паузу.">Для игры нужен браузер с поддержкой Canvas.</canvas>
+<div id="overlay" class="overlay"><div><p id="overlay-label" class="eyebrow">Уровень 1</p><h2 id="overlay-title">Поймай ритм</h2><p id="overlay-text">Отбивай мяч платформой и убери все блоки. На всю игру у тебя три попытки.</p><button id="action" class="primary">Начать игру</button></div></div>
+</div>
+<div class="game-actions"><button id="pause" disabled>Пауза</button><button id="restart">Сначала</button><span id="status" role="status" aria-live="polite">Готов к запуску</span></div>
+<div class="touch-controls" aria-label="Сенсорное управление"><button id="left" aria-label="Двигать влево">←</button><span>Или веди пальцем по полю</span><button id="right" aria-label="Двигать вправо">→</button></div>
+</section>
+<aside class="game-side"><p class="eyebrow">Как играть</p><h2>Держи мяч<br>в игре</h2><p>Двигай платформу под мяч. Удар у края меняет направление сильнее, чем удар по центру.</p><dl class="controls"><dt>Мышь</dt><dd>Движение по полю</dd><dt>Клавиатура</dt><dd>← → или A / D</dd><dt>Пробел</dt><dd>Запустить мяч</dd><dt>P</dt><dd>Пауза и продолжение</dd><dt>Телефон</dt><dd>Касание и движение</dd></dl><div class="level-guide"><span>01</span><p><strong>Поймай ритм</strong>Широкая платформа и ровное поле.</p></div><div class="level-guide"><span>02</span><p><strong>Быстрее</strong>Мяч ускоряется, платформа сужается.</p></div><div class="level-guide"><span>03</span><p><strong>Двойной удар</strong>Блоки с полоской требуют два попадания.</p></div><p class="game-note">Все три уровня пройдены, когда на поле не осталось блоков. После потери трёх мячей можно начать заново.</p></aside>
+</main>
+<footer class="game-footer">Соколов Никита Константинович · К3339 <a href="../checks.html">Проверка и исходники</a></footer>
+<script type="module" src="game.js"></script>
+</body></html>
