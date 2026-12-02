@@ -19,7 +19,7 @@ with TemporaryDirectory() as temp:
 def diagram(name, title, nodes, edges, height=1100):
     width = 800
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="800" height="%d" viewBox="0 0 800 %d">' % (height,height), '<rect width="800" height="%d" fill="white"/>' % height, '<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#162d39"/></marker></defs>']
-    pdf = Canvas(str(out / (name + '.pdf')), pagesize=(595.28,841.89))
+    pdf = Canvas(str(out / (name + '.pdf')), pagesize=(595.28,841.89), invariant=1)
     scale = min(555.28 / width, 801.89 / height)
     pdf.translate((595.28 - width * scale) / 2, (841.89 - height * scale) / 2)
     pdf.scale(scale, scale)
@@ -109,7 +109,7 @@ diagram('algorithm-transport','Схема Т. Транспортный симп�
  E([(225,865),(120,865),(120,435),(225,435)],'Нет',170,845)],1080)
 
 diagram('algorithm-anneal','Схема О. Имитация отжига',[
- N('term',65,'Начало',w=160,h=36),N('data',125,'Ввести данные, поставки, параметры'),
+ N('term',65,'Начало',w=160,h=36),N('data',125,'Ввести данные, поставки|и параметры'),
  N('decision',205,'Вход и начальный|план допустимы?',h=80),
  N('data',205,'Вывести ошибку',x=670,w=200),
  N('prep',300,'Задать генератор, t = 0|Текущий и лучший планы'),
@@ -117,7 +117,7 @@ diagram('algorithm-anneal','Схема О. Имитация отжига',[
  N('data',395,'Вывести лучший|план и журнал',x=670,w=200),
  N('process',480,'Рассчитать температуру|Предложить соседний план'),
  N('decision',570,'Сосед допустим?',h=70),
- N('process',660,'Рассчитать стоимость, Δ и u'),
+ N('process',660,'Рассчитать стоимость,|её изменение и число u'),
  N('decision',750,'Принять переход?',h=70),
  N('process',845,'Обновить текущий|и при улучшении лучший план'),
  N('process',940,'Записать шаг, увеличить t'),

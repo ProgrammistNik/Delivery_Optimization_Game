@@ -8,6 +8,7 @@ try{
  const page=await browser.newPage({viewport:{width:1440,height:1000}});
  page.on('pageerror',e=>issues.push(e.message));page.on('response',r=>{if(r.status()>=400)issues.push(r.url()+': '+r.status());});
  await page.goto(base+'/game/');await page.locator('#theta').waitFor();
+ await page.locator('#content').screenshot({path:'site/assets/screens/prototype-lesson.png'});
  await page.fill('#theta','7');await page.fill('#estimate','53');await page.click('#checkSupply');
  assert.match(await page.locator('#feedback').innerText(),/отрицательной/);
  await page.fill('#theta','6');await page.click('#checkSupply');await page.click('#continueSupply');
@@ -22,6 +23,7 @@ try{
  const download=page.waitForEvent('download');await page.click('#download');assert.equal((await download).suggestedFilename(),'delivery-result.json');
  mkdirSync('site/assets/screens',{recursive:true});
  await page.screenshot({path:'site/assets/screens/prototype-desktop.png',fullPage:true});
+ await page.locator('.layout.wide').screenshot({path:'site/assets/screens/prototype-plan.png'});
  await page.selectOption('#mission','readiness');await page.locator('#supply').fill('1');await page.locator('#supply').dispatchEvent('input');
  for(const j of [0,1])await page.click('[data-move="'+j+',1,-1"]');
  await page.click('#dispatch');await page.click('#compare');assert.match(await page.locator('#comparison').innerText(),/улучшил результат/);

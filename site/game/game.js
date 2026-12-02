@@ -1,6 +1,7 @@
 import {validateScene,demands,shipments,supplyRange,evaluate,initialRoutes,realizedScenario,clone} from './solver/model.js';
 import {transport} from './solver/transport.js';
-import {anneal,accept} from './solver/anneal.js';
+import {accept} from './solver/anneal.js';
+import {solveScene} from './solver/solve.js';
 const $=s=>document.querySelector(s), money=v=>v.toLocaleString('ru-RU',{maximumFractionDigits:1});
 const content=$('#content');
 let scenes,tab='supply',supplyRound=0,supplyDone=false,question=0,answered=false,errors=0,mission='shift',routes,z,result=null;
@@ -11,7 +12,7 @@ function feedback(text,good=false){const el=$('#feedback');el.textContent=text;e
 function metrics(entries){return '<div class="metricrow">'+entries.map(([name,value])=>'<div class="metric"><strong>'+money(value)+'</strong><span>'+name+'</span></div>').join('')+'</div>';}
 function supplyTable(s,x,cycle=false){return '<div class="tablewrap"><table><thead><tr><th>Склад</th><th>Депо 1</th><th>Депо 2</th><th>Запас</th></tr></thead><tbody>'+x.map((r,i)=>'<tr><th>Склад '+(i+1)+'</th>'+r.map((v,j)=>'<td><strong>'+v+'</strong><small>'+s.cost[i][j]+' у. е. / ед.</small>'+(cycle?'<span class="cycle">'+(i===j?'+ θ':'− θ')+'</span>':'')+'</td>').join('')+'<td>'+s.supply[i]+'</td></tr>').join('')+'<tr><th>Спрос</th>'+demands(s).map(v=>'<td>'+v+'</td>').join('')+'<td></td></tr></tbody></table></div>';}
 function setTab(next){tab=next;$('#notice').textContent='';document.querySelectorAll('[data-tab]').forEach(b=>{if(b.dataset.tab===tab)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});render();}
-function render(){if(tab==='supply')renderSupply();else if(tab==='anneal')renderAnneal();else renderShift();}
+function render(){document.querySelectorAll('[data-tab]').forEach(b=>{const name=b.dataset.tab;b.textContent=({supply:'01 Поставки',anneal:'02 Отжиг',shift:'03 Твоя смена'})[name]+(progress[name]?' ✓':'');});if(tab==='supply')renderSupply();else if(tab==='anneal')renderAnneal();else renderShift();}
 function renderSupply(){
  const s=clone(scenes.small);if(supplyRound)s.supply=[10,4];
  const start=shipments(s,supplyRange(s)[0]),opt=transport(s.supply,demands(s),s.cost,start),cost=opt.log[0].cost;
@@ -79,8 +80,8 @@ function showResult(){
  $('#result').innerHTML='<section class="panel result"><span class="tag">'+(passed?'Смена выполнена':'Бюджет превышен')+'</span><h2>'+(passed?'Заказы доставлены. План уложился в бюджет.':'Заказы доставлены, но план нужно улучшить.')+'</h2><p>Ожидаемые расходы '+money(r.score.total)+' у. е. В выпавшем сценарии время в пути умножилось на '+actual.multiplier+', фактические расходы '+money(actual.total)+' у. е.</p><div class="tablewrap"><table><thead><tr><th>Район</th><th>Порядок</th><th>Возврат, мин</th><th>Опоздание, мин</th></tr></thead><tbody>'+actual.details.map(d=>'<tr><td>'+(d.district+1)+'</td><td>'+r.routes[d.district][d.vehicle].join(' → ')+'</td><td>'+money(d.finish)+'</td><td>'+money(d.visits.reduce((v,a)=>v+a.late,0))+'</td></tr>').join('')+'</tbody></table></div><div class="actions"><button id="compare">Сравнить с алгоритмом</button><button id="download">Скачать результат</button></div><div id="comparison"></div></section>';
  $('#download').onclick=()=>{const blob=new Blob([JSON.stringify(result,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='delivery-result.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
  $('#compare').onclick=()=>{
- const started=performance.now(),supply=transport(s.supply,demands(s),s.cost),search=anneal(s,supply.x),score=evaluate(s,supply.x,search.routes);
- result.algorithm={x:supply.x,routes:search.routes,score,options:search.options,evaluations:search.evaluations,elapsedMs:performance.now()-started};
+ const {supply,search,score,checks,elapsedMs}=solveScene(s);
+ result.algorithm={x:supply.x,routes:search.routes,score,checks,options:search.options,evaluations:search.evaluations,elapsedMs};
  $('#comparison').innerHTML='<div class="feedback good"><p>Последовательный алгоритм: <b>'+money(score.total)+' у. е.</b> Твой план: <b>'+money(r.score.total)+' у. е.</b></p><p>Поставки: '+JSON.stringify(supply.x)+'. Маршруты: '+search.routes.map((d,j)=>'район '+(j+1)+' '+d[0].join(' → ')).join('; ')+'.</p><p>Сначала симплекс-метод минимизировал тарифы, затем отжиг проверил 3000 предложений маршрута. Seed: '+s.seed+'. Это лучший найденный план данной схемы, не гарантия общего оптимума.</p><p>'+(r.score.total<score.total?'Ты улучшил результат последовательной схемы. Поставки влияют на готовность депо, поэтому минимум тарифов не всегда даёт минимум всех затрат.':r.score.total>score.total?'Сравни порядок адресов и стоимость поставок. Вернись к плану и попробуй сократить разницу.':'Результаты совпали. Попробуй задание Цена ожидания, где связь поставок и маршрутов заметнее.')+'</p></div>';
  };
 }

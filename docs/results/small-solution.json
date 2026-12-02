@@ -33410,7 +33410,11 @@
       }
     ]
   },
-  "elapsedMs": 13.280207999999998,
+  "checks": {
+    "supply": [],
+    "routes": []
+  },
+  "elapsedMs": 13.812125,
   "control": {
     "x": [
       [
