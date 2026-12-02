@@ -7,12 +7,12 @@ const small = {
   depots:[[4,3],[5,2]].map((q,j)=>({vehicles:1, customers:q.map((q,i)=>({q,earliest:0,latest:(j?45:20)+i*5,service:2})),distance:matrix,time:matrix.map(r=>r.map(v=>2*v))}))
 };
 const counter = structuredClone(small);
-counter.name='Цена ожидания'; counter.haul=[[5,5],[5,40]]; counter.budget=160;
+counter.name='Цена ожидания'; counter.haul=[[5,5],[5,40]]; counter.budget=170;
 function scene(n, vehicles, capacity, name) {
   const coords=[[0,0],[2,1],[5,1],[1,4],[5,5],[3,7],[7,3]].slice(0,n+1);
   const distance=coords.map(a=>coords.map(b=>Math.round(Math.hypot(a[0]-b[0],a[1]-b[1])*10)/10));
   const s=structuredClone(small);
-  s.name=name; s.capacity=capacity; s.supply=[n*2+2,n*2-2]; s.budget=n===3?280:620;
+  s.name=name; s.capacity=capacity; s.supply=[n*2+2,n*2-2]; s.budget=n===3?310:620;
   s.depots=[0,1].map(j=>({vehicles,customers:Array.from({length:n},(_,i)=>({q:2,earliest:0,latest:([35,20,55,45,70,40][i])+j*20,service:2})),distance,time:distance.map(row=>row.map(v=>2*v)),coords}));
   return s;
 }
