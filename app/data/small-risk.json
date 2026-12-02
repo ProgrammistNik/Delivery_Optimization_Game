@@ -1,0 +1,154 @@
+{
+  "name": "Ожидание и максимум выбирают разные пути",
+  "supply": [
+    8,
+    6
+  ],
+  "capacity": 7,
+  "cost": [
+    [
+      4,
+      7
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "haul": [
+    [
+      10,
+      30
+    ],
+    [
+      25,
+      12
+    ]
+  ],
+  "prices": {
+    "km": 2,
+    "minute": 1,
+    "late": 3
+  },
+  "budget": 170,
+  "seed": 42,
+  "weatherSeed": 19,
+  "scenarios": [
+    {
+      "multiplier": 1,
+      "probability": 0.5
+    },
+    {
+      "multiplier": 1.5,
+      "probability": 0.3
+    },
+    {
+      "multiplier": 2.5,
+      "probability": 0.2
+    }
+  ],
+  "depots": [
+    {
+      "vehicles": 1,
+      "customers": [
+        {
+          "q": 4,
+          "earliest": 0,
+          "latest": 24,
+          "service": 2
+        },
+        {
+          "q": 3,
+          "earliest": 0,
+          "latest": 16,
+          "service": 2
+        }
+      ],
+      "distance": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "time": [
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          6,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "vehicles": 1,
+      "customers": [
+        {
+          "q": 5,
+          "earliest": 0,
+          "latest": 45,
+          "service": 2
+        },
+        {
+          "q": 2,
+          "earliest": 0,
+          "latest": 50,
+          "service": 2
+        }
+      ],
+      "distance": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "time": [
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          6,
+          2,
+          0
+        ]
+      ]
+    }
+  ]
+}
