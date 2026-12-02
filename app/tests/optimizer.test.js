@@ -51,7 +51,9 @@ test('temperature governs acceptance, improvements always accepted',()=>{
 test('invalid inputs and infeasible indivisible orders rejected',()=>{
  const s=load('small');s.scenarios[0].probability=0.9;assert.throws(()=>validateScene(s));
  const t=load('small');t.depots[0].vehicles=2;t.capacity=4;t.depots[0].customers=[{q:3,earliest:0,latest:30,service:0},{q:3,earliest:0,latest:30,service:0},{q:2,earliest:0,latest:30,service:0}];
- assert.throws(()=>validateScene(t));
+ t.supply=[6,6];t.depots[0].distance=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i===j?0:1));t.depots[0].time=t.depots[0].distance;
+ t.depots[1].customers.forEach(c=>c.q=2);
+ assert.throws(()=>validateScene(t),/Заказы не помещаются/);
  assert.throws(()=>evaluate(load('small'),[[7,1],[0,6]],[[[1,1]],[[1,2]]]));
 });
 test('empty vehicle costs zero and early arrival waits',()=>{
