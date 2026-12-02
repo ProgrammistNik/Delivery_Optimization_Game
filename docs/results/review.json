@@ -1,0 +1,5018 @@
+{
+  "pivot": {
+    "iteration": 1,
+    "enter": 3,
+    "leave": 2,
+    "theta": 6,
+    "delta": -6,
+    "cycle": [
+      {
+        "cell": 3,
+        "sign": 1
+      },
+      {
+        "cell": 2,
+        "sign": -1
+      },
+      {
+        "cell": 0,
+        "sign": 1
+      },
+      {
+        "cell": 1,
+        "sign": -1
+      }
+    ],
+    "cost": 53,
+    "x": [
+      [
+        7,
+        1
+      ],
+      [
+        0,
+        6
+      ]
+    ]
+  },
+  "readiness": [
+    {
+      "x": [
+        [
+          7,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "score": {
+        "supply": 53,
+        "ready": [
+          5,
+          40
+        ],
+        "travel": 24,
+        "time": 87.80000000000001,
+        "late": 9,
+        "total": 173.8,
+        "max": 226,
+        "scenarios": [
+          {
+            "multiplier": 1,
+            "probability": 0.5,
+            "supply": 53,
+            "travel": 24,
+            "time": 77,
+            "late": 0,
+            "total": 154,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 21,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 9,
+                    "start": 9,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 13,
+                    "start": 13,
+                    "late": 0
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 40,
+                "finish": 56,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 44,
+                    "start": 44,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 48,
+                    "start": 48,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "multiplier": 1.5,
+            "probability": 0.3,
+            "supply": 53,
+            "travel": 24,
+            "time": 89,
+            "late": 6,
+            "total": 172,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 27,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 11,
+                    "start": 11,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 16,
+                    "start": 16,
+                    "late": 0
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 40,
+                "finish": 62,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 46,
+                    "start": 46,
+                    "late": 1
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 51,
+                    "start": 51,
+                    "late": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "multiplier": 2.5,
+            "probability": 0.2,
+            "supply": 53,
+            "travel": 24,
+            "time": 113,
+            "late": 36,
+            "total": 226,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 39,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 15,
+                    "start": 15,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 22,
+                    "start": 22,
+                    "late": 0
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 40,
+                "finish": 74,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 50,
+                    "start": 50,
+                    "late": 5
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 57,
+                    "start": 57,
+                    "late": 7
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "x": [
+        [
+          1,
+          7
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "score": {
+        "supply": 89,
+        "ready": [
+          5,
+          5
+        ],
+        "travel": 24,
+        "time": 52.800000000000004,
+        "late": 0,
+        "total": 165.8,
+        "max": 191,
+        "scenarios": [
+          {
+            "multiplier": 1,
+            "probability": 0.5,
+            "supply": 89,
+            "travel": 24,
+            "time": 42,
+            "late": 0,
+            "total": 155,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 21,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 9,
+                    "start": 9,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 13,
+                    "start": 13,
+                    "late": 0
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 21,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 9,
+                    "start": 9,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 13,
+                    "start": 13,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "multiplier": 1.5,
+            "probability": 0.3,
+            "supply": 89,
+            "travel": 24,
+            "time": 54,
+            "late": 0,
+            "total": 167,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 27,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 11,
+                    "start": 11,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 16,
+                    "start": 16,
+                    "late": 0
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 27,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 11,
+                    "start": 11,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 16,
+                    "start": 16,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "multiplier": 2.5,
+            "probability": 0.2,
+            "supply": 89,
+            "travel": 24,
+            "time": 78,
+            "late": 0,
+            "total": 191,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 39,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 15,
+                    "start": 15,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 22,
+                    "start": 22,
+                    "late": 0
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 5,
+                "finish": 39,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 15,
+                    "start": 15,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 22,
+                    "start": 22,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "comparisons": {
+    "fleet": {
+      "runs": [
+        {
+          "seed": 0,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1268,
+          "acceptanceRejected": 1725,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 0,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1268,
+          "acceptanceRejected": 1662,
+          "acceptedWorse": 34,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 1,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1283,
+          "acceptanceRejected": 1711,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 1,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1283,
+          "acceptanceRejected": 1644,
+          "acceptedWorse": 34,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 2,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1271,
+          "acceptanceRejected": 1722,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 2,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1271,
+          "acceptanceRejected": 1658,
+          "acceptedWorse": 29,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 3,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1314,
+          "acceptanceRejected": 1679,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 3,
+          "method": "anneal",
+          "value": 604.6400000000001,
+          "infeasibleRejected": 1314,
+          "acceptanceRejected": 1620,
+          "acceptedWorse": 31,
+          "routes": [
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 4,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1287,
+          "acceptanceRejected": 1705,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 4,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1287,
+          "acceptanceRejected": 1622,
+          "acceptedWorse": 41,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 5,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1276,
+          "acceptanceRejected": 1715,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 5,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1276,
+          "acceptanceRejected": 1657,
+          "acceptedWorse": 28,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 6,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1249,
+          "acceptanceRejected": 1745,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 6,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1249,
+          "acceptanceRejected": 1699,
+          "acceptedWorse": 22,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 7,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1303,
+          "acceptanceRejected": 1690,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 7,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1303,
+          "acceptanceRejected": 1607,
+          "acceptedWorse": 45,
+          "routes": [
+            [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 8,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1297,
+          "acceptanceRejected": 1695,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 8,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1297,
+          "acceptanceRejected": 1626,
+          "acceptedWorse": 35,
+          "routes": [
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 9,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1300,
+          "acceptanceRejected": 1694,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 9,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1300,
+          "acceptanceRejected": 1635,
+          "acceptedWorse": 30,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 10,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1297,
+          "acceptanceRejected": 1697,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 10,
+          "method": "anneal",
+          "value": 604.6400000000001,
+          "infeasibleRejected": 1297,
+          "acceptanceRejected": 1630,
+          "acceptedWorse": 32,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 11,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1322,
+          "acceptanceRejected": 1671,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 11,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1322,
+          "acceptanceRejected": 1606,
+          "acceptedWorse": 32,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 12,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1259,
+          "acceptanceRejected": 1735,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 12,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1259,
+          "acceptanceRejected": 1667,
+          "acceptedWorse": 34,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 13,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1289,
+          "acceptanceRejected": 1704,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 13,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1289,
+          "acceptanceRejected": 1635,
+          "acceptedWorse": 36,
+          "routes": [
+            [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 14,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1267,
+          "acceptanceRejected": 1727,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 14,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1267,
+          "acceptanceRejected": 1641,
+          "acceptedWorse": 43,
+          "routes": [
+            [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 15,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1268,
+          "acceptanceRejected": 1726,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 15,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1268,
+          "acceptanceRejected": 1622,
+          "acceptedWorse": 56,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 16,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1252,
+          "acceptanceRejected": 1742,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 16,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1252,
+          "acceptanceRejected": 1652,
+          "acceptedWorse": 47,
+          "routes": [
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 17,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1258,
+          "acceptanceRejected": 1735,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 17,
+          "method": "anneal",
+          "value": 604.6400000000001,
+          "infeasibleRejected": 1258,
+          "acceptanceRejected": 1675,
+          "acceptedWorse": 29,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 18,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1285,
+          "acceptanceRejected": 1706,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 18,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1285,
+          "acceptanceRejected": 1639,
+          "acceptedWorse": 35,
+          "routes": [
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 19,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1295,
+          "acceptanceRejected": 1699,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 19,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1295,
+          "acceptanceRejected": 1619,
+          "acceptedWorse": 43,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 20,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1311,
+          "acceptanceRejected": 1683,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 20,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1311,
+          "acceptanceRejected": 1619,
+          "acceptedWorse": 33,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 21,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1348,
+          "acceptanceRejected": 1643,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 21,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1348,
+          "acceptanceRejected": 1580,
+          "acceptedWorse": 32,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 22,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1258,
+          "acceptanceRejected": 1736,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 22,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1258,
+          "acceptanceRejected": 1651,
+          "acceptedWorse": 41,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 23,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1248,
+          "acceptanceRejected": 1746,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 23,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1248,
+          "acceptanceRejected": 1651,
+          "acceptedWorse": 45,
+          "routes": [
+            [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 24,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1255,
+          "acceptanceRejected": 1739,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 24,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1255,
+          "acceptanceRejected": 1680,
+          "acceptedWorse": 32,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 25,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1343,
+          "acceptanceRejected": 1650,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 25,
+          "method": "anneal",
+          "value": 604.6400000000001,
+          "infeasibleRejected": 1343,
+          "acceptanceRejected": 1579,
+          "acceptedWorse": 33,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 26,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1233,
+          "acceptanceRejected": 1761,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 26,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1233,
+          "acceptanceRejected": 1677,
+          "acceptedWorse": 41,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 27,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1250,
+          "acceptanceRejected": 1743,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 27,
+          "method": "anneal",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1250,
+          "acceptanceRejected": 1677,
+          "acceptedWorse": 34,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 28,
+          "method": "greedy",
+          "value": 602.34,
+          "infeasibleRejected": 1274,
+          "acceptanceRejected": 1719,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 28,
+          "method": "anneal",
+          "value": 602.34,
+          "infeasibleRejected": 1274,
+          "acceptanceRejected": 1641,
+          "acceptedWorse": 43,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 29,
+          "method": "greedy",
+          "value": 600.0400000000001,
+          "infeasibleRejected": 1355,
+          "acceptanceRejected": 1639,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                3,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 29,
+          "method": "anneal",
+          "value": 604.6400000000001,
+          "infeasibleRejected": 1355,
+          "acceptanceRejected": 1558,
+          "acceptedWorse": 38,
+          "routes": [
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        }
+      ],
+      "equalInvalidSeeds": 30,
+      "medianGreedy": 600.0400000000001,
+      "medianAnneal": 602.34
+    },
+    "fleet-mixed": {
+      "runs": [
+        {
+          "seed": 0,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1885,
+          "acceptanceRejected": 1115,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 0,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1852,
+          "acceptanceRejected": 1095,
+          "acceptedWorse": 26,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 1,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1929,
+          "acceptanceRejected": 1071,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 1,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1871,
+          "acceptanceRejected": 1074,
+          "acceptedWorse": 24,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 2,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1870,
+          "acceptanceRejected": 1130,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 2,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1832,
+          "acceptanceRejected": 1100,
+          "acceptedWorse": 33,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 3,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1883,
+          "acceptanceRejected": 1117,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 3,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1812,
+          "acceptanceRejected": 1143,
+          "acceptedWorse": 21,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 4,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1877,
+          "acceptanceRejected": 1123,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 4,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1807,
+          "acceptanceRejected": 1139,
+          "acceptedWorse": 27,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 5,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1940,
+          "acceptanceRejected": 1060,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 5,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1892,
+          "acceptanceRejected": 1047,
+          "acceptedWorse": 29,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 6,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1901,
+          "acceptanceRejected": 1099,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 6,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1861,
+          "acceptanceRejected": 1091,
+          "acceptedWorse": 22,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 7,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1886,
+          "acceptanceRejected": 1114,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 7,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1890,
+          "acceptanceRejected": 1064,
+          "acceptedWorse": 23,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 8,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1942,
+          "acceptanceRejected": 1058,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 8,
+          "method": "anneal",
+          "value": 620.98,
+          "infeasibleRejected": 1938,
+          "acceptanceRejected": 1006,
+          "acceptedWorse": 27,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 9,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1894,
+          "acceptanceRejected": 1106,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 9,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1911,
+          "acceptanceRejected": 1062,
+          "acceptedWorse": 13,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 10,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1921,
+          "acceptanceRejected": 1079,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 10,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1875,
+          "acceptanceRejected": 1088,
+          "acceptedWorse": 18,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 11,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1895,
+          "acceptanceRejected": 1105,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 11,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1886,
+          "acceptanceRejected": 1054,
+          "acceptedWorse": 30,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 12,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1890,
+          "acceptanceRejected": 1110,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 12,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1867,
+          "acceptanceRejected": 1075,
+          "acceptedWorse": 29,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 13,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1891,
+          "acceptanceRejected": 1109,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 13,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1865,
+          "acceptanceRejected": 1084,
+          "acceptedWorse": 25,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 14,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1886,
+          "acceptanceRejected": 1114,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 14,
+          "method": "anneal",
+          "value": 620.98,
+          "infeasibleRejected": 1880,
+          "acceptanceRejected": 1083,
+          "acceptedWorse": 19,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 15,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1876,
+          "acceptanceRejected": 1124,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 15,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1816,
+          "acceptanceRejected": 1135,
+          "acceptedWorse": 24,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 16,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1850,
+          "acceptanceRejected": 1150,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 16,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1854,
+          "acceptanceRejected": 1094,
+          "acceptedWorse": 25,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 17,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1880,
+          "acceptanceRejected": 1120,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 17,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1829,
+          "acceptanceRejected": 1123,
+          "acceptedWorse": 24,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 18,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1863,
+          "acceptanceRejected": 1137,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 18,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1820,
+          "acceptanceRejected": 1115,
+          "acceptedWorse": 33,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 19,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1910,
+          "acceptanceRejected": 1090,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 19,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1855,
+          "acceptanceRejected": 1111,
+          "acceptedWorse": 16,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 20,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1935,
+          "acceptanceRejected": 1065,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 20,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1880,
+          "acceptanceRejected": 1059,
+          "acceptedWorse": 29,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 21,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1881,
+          "acceptanceRejected": 1119,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 21,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1883,
+          "acceptanceRejected": 1074,
+          "acceptedWorse": 22,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 22,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1892,
+          "acceptanceRejected": 1108,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 22,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1820,
+          "acceptanceRejected": 1119,
+          "acceptedWorse": 29,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 23,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1933,
+          "acceptanceRejected": 1067,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 23,
+          "method": "anneal",
+          "value": 606.1,
+          "infeasibleRejected": 1928,
+          "acceptanceRejected": 995,
+          "acceptedWorse": 39,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                3
+              ],
+              [
+                1,
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 24,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1903,
+          "acceptanceRejected": 1097,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 24,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1891,
+          "acceptanceRejected": 1060,
+          "acceptedWorse": 24,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 25,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1910,
+          "acceptanceRejected": 1090,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 25,
+          "method": "anneal",
+          "value": 620.98,
+          "infeasibleRejected": 1896,
+          "acceptanceRejected": 1034,
+          "acceptedWorse": 36,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 26,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1879,
+          "acceptanceRejected": 1121,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 26,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1817,
+          "acceptanceRejected": 1123,
+          "acceptedWorse": 29,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                2,
+                6,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 27,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1866,
+          "acceptanceRejected": 1134,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 27,
+          "method": "anneal",
+          "value": 616.62,
+          "infeasibleRejected": 1874,
+          "acceptanceRejected": 1057,
+          "acceptedWorse": 32,
+          "routes": [
+            [
+              [
+                1,
+                4,
+                5
+              ],
+              [
+                2,
+                6,
+                3
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 28,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1866,
+          "acceptanceRejected": 1134,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 28,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1864,
+          "acceptanceRejected": 1094,
+          "acceptedWorse": 21,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 29,
+          "method": "greedy",
+          "value": 620.98,
+          "infeasibleRejected": 1882,
+          "acceptanceRejected": 1118,
+          "acceptedWorse": 0,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                5,
+                4,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "seed": 29,
+          "method": "anneal",
+          "value": 594.12,
+          "infeasibleRejected": 1849,
+          "acceptanceRejected": 1100,
+          "acceptedWorse": 25,
+          "routes": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6,
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                6,
+                4
+              ],
+              [
+                1,
+                3,
+                5
+              ]
+            ]
+          ]
+        }
+      ],
+      "equalInvalidSeeds": 0,
+      "medianGreedy": 620.98,
+      "medianAnneal": 594.12
+    }
+  },
+  "mixedWitness": {
+    "valid": [
+      [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    ],
+    "invalid": [
+      [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    ],
+    "invalidErrors": [
+      "Перегружена машина 1 района 1"
+    ]
+  },
+  "criteria": {
+    "x": [
+      [
+        7,
+        1
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "mean": {
+      "x": [
+        [
+          7,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "routes": [
+        [
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "score": {
+        "supply": 53,
+        "ready": [
+          10,
+          30
+        ],
+        "travel": 24,
+        "time": 82.80000000000001,
+        "late": 12.9,
+        "total": 172.7,
+        "max": 236,
+        "scenarios": [
+          {
+            "multiplier": 1,
+            "probability": 0.5,
+            "supply": 53,
+            "travel": 24,
+            "time": 72,
+            "late": 0,
+            "total": 149,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 10,
+                "finish": 26,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 2,
+                    "arrival": 16,
+                    "start": 16,
+                    "late": 0
+                  },
+                  {
+                    "id": 1,
+                    "arrival": 20,
+                    "start": 20,
+                    "late": 0
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 30,
+                "finish": 46,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 34,
+                    "start": 34,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 38,
+                    "start": 38,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "multiplier": 1.5,
+            "probability": 0.3,
+            "supply": 53,
+            "travel": 24,
+            "time": 84,
+            "late": 9,
+            "total": 170,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 10,
+                "finish": 32,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 2,
+                    "arrival": 19,
+                    "start": 19,
+                    "late": 3
+                  },
+                  {
+                    "id": 1,
+                    "arrival": 24,
+                    "start": 24,
+                    "late": 0
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 30,
+                "finish": 52,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 36,
+                    "start": 36,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 41,
+                    "start": 41,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "multiplier": 2.5,
+            "probability": 0.2,
+            "supply": 53,
+            "travel": 24,
+            "time": 108,
+            "late": 51,
+            "total": 236,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 10,
+                "finish": 44,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 2,
+                    "arrival": 25,
+                    "start": 25,
+                    "late": 9
+                  },
+                  {
+                    "id": 1,
+                    "arrival": 32,
+                    "start": 32,
+                    "late": 8
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 30,
+                "finish": 64,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 40,
+                    "start": 40,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 47,
+                    "start": 47,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "count": 4,
+      "criterion": "total"
+    },
+    "max": {
+      "x": [
+        [
+          7,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "routes": [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "score": {
+        "supply": 53,
+        "ready": [
+          10,
+          30
+        ],
+        "travel": 24,
+        "time": 82.80000000000001,
+        "late": 14.100000000000001,
+        "total": 173.9,
+        "max": 218,
+        "scenarios": [
+          {
+            "multiplier": 1,
+            "probability": 0.5,
+            "supply": 53,
+            "travel": 24,
+            "time": 72,
+            "late": 6,
+            "total": 155,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 10,
+                "finish": 26,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 14,
+                    "start": 14,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 18,
+                    "start": 18,
+                    "late": 2
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 30,
+                "finish": 46,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 34,
+                    "start": 34,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 38,
+                    "start": 38,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "multiplier": 1.5,
+            "probability": 0.3,
+            "supply": 53,
+            "travel": 24,
+            "time": 84,
+            "late": 15,
+            "total": 176,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 10,
+                "finish": 32,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 16,
+                    "start": 16,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 21,
+                    "start": 21,
+                    "late": 5
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 30,
+                "finish": 52,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 36,
+                    "start": 36,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 41,
+                    "start": 41,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "multiplier": 2.5,
+            "probability": 0.2,
+            "supply": 53,
+            "travel": 24,
+            "time": 108,
+            "late": 33,
+            "total": 218,
+            "details": [
+              {
+                "district": 0,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 10,
+                "finish": 44,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 20,
+                    "start": 20,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 27,
+                    "start": 27,
+                    "late": 11
+                  }
+                ]
+              },
+              {
+                "district": 1,
+                "vehicle": 0,
+                "load": 7,
+                "ready": 30,
+                "finish": 64,
+                "distance": 6,
+                "visits": [
+                  {
+                    "id": 1,
+                    "arrival": 40,
+                    "start": 40,
+                    "late": 0
+                  },
+                  {
+                    "id": 2,
+                    "arrival": 47,
+                    "start": 47,
+                    "late": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "count": 4,
+      "criterion": "max"
+    }
+  },
+  "acceptance": [
+    {
+      "T": 2,
+      "delta": 8,
+      "probability": 0.01831563888873418
+    },
+    {
+      "T": 20,
+      "delta": 8,
+      "probability": 0.6703200460356393
+    },
+    {
+      "T": 100,
+      "delta": 8,
+      "probability": 0.9231163463866358
+    }
+  ]
+}
