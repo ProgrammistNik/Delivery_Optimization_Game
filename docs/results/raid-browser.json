@@ -1,0 +1,54 @@
+{
+  "result": "passed",
+  "input": "Keyboard and touch events; no game-state edits",
+  "trace": [
+    {
+      "t": 8.049700000000046,
+      "hp": 100,
+      "lit": 0,
+      "enemies": 1
+    },
+    {
+      "t": 16.182699999999922,
+      "hp": 88,
+      "lit": 0,
+      "enemies": 3
+    },
+    {
+      "t": 24.19909999999977,
+      "hp": 88,
+      "lit": 1,
+      "enemies": 1
+    },
+    {
+      "t": 32.23199999999945,
+      "hp": 73,
+      "lit": 2,
+      "enemies": 1
+    }
+  ],
+  "final": {
+    "time": 38.69849999999985,
+    "hp": 95,
+    "lit": 4,
+    "sector": 2
+  },
+  "checks": [
+    "planning",
+    "transport pivot",
+    "route swap",
+    "24-step cooling",
+    "movement",
+    "dash",
+    "pulse",
+    "pause",
+    "extraction",
+    "upgrade",
+    "next sector",
+    "persistence",
+    "JSON",
+    "touch",
+    "mobile layout",
+    "no page errors"
+  ]
+}
