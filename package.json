@@ -1,17 +1,19 @@
 {
   "name": "delivery-optimization-game",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/engine.test.js app/tests/optimizer.test.js tests/session.test.js tests/cooling.test.js",
+    "test": "node --test tests/engine.test.js app/tests/optimizer.test.js tests/session.test.js tests/cooling.test.js tests/raid.test.js",
     "test:browser": "node tests/browser.mjs",
     "test:prototype": "node tests/prototype.mjs",
     "build:game": "node scripts/build-game.mjs",
     "experiment": "node app/experiments.mjs",
     "serve": "python3 -m http.server 4173 --directory site",
     "review": "node app/review.mjs",
-    "test:review": "node tests/review.mjs"
+    "test:review": "node tests/review.mjs",
+    "test:raid": "node tests/raid-browser.mjs",
+    "test:raid-failure": "node tests/raid-failure.mjs"
   },
   "devDependencies": {
     "playwright": "1.65.1"

@@ -6,7 +6,7 @@ const capture=process.env.SAVE_SCREENSHOTS!=='0';
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true});
 const issues=[];
 async function screen(page,name){if(capture){mkdirSync('site/assets/screens',{recursive:true});await page.screenshot({path:`site/assets/screens/prototype-v04-${name}.png`,fullPage:true});}}
-async function start(page){await page.goto(base+'/game/');await page.click('[data-contract="1"]');await page.click('#cargo-move');await page.click('#to-route');for(const j of [0,1])for(const id of [3,2,1]){await page.focus(`#stop-${j}-${id}`);await page.keyboard.press('Enter');}}
+async function start(page){await page.goto(base+'/game/lab.html');await page.click('[data-contract="1"]');await page.click('#cargo-move');await page.click('#to-route');for(const j of [0,1])for(const id of [3,2,1]){await page.focus(`#stop-${j}-${id}`);await page.keyboard.press('Enter');}}
 async function series(page,profile){await page.click(`[data-schedule="${profile}"]`);assert.match(await page.locator('#cooling-progress').innerText(),/0 \/ 24/);for(let i=1;i<=24;i++){await page.click('#cooling-step');assert.match(await page.locator('#cooling-progress').innerText(),new RegExp(`${i} / 24`));if(i===8)await screen(page,profile);}assert.equal(await page.locator('#cooling-step').count(),0);assert.equal(await page.locator('#cooling-complete').count(),1);}
 try{
  const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});page.on('pageerror',e=>issues.push(e.message));page.on('response',r=>{if(r.status()>=400)issues.push(r.url()+': '+r.status());});

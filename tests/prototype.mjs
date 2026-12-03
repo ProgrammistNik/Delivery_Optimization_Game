@@ -11,7 +11,7 @@ async function final(page){await page.click('#dispatch');await page.locator('#pa
 try{
  const page=await browser.newPage({viewport:{width:1440,height:1000}});
  page.on('pageerror',e=>issues.push(e.message));page.on('response',r=>{if(r.status()>=400)issues.push(r.url()+': '+r.status());});
- await page.goto(base+'/game/');await page.locator('#start').waitFor();await screenshot(page,'start');
+ await page.goto(base+'/game/lab.html');await page.locator('#start').waitFor();await screenshot(page,'start');
  await page.click('#start');await screenshot(page,'cargo');await page.click('#to-route');assert.equal(await page.locator('#dispatch').isDisabled(),true);
  await stops(page,2);await final(page);assert.match(await page.locator('.panel').innerText(),/Нужен другой план/i);
  await page.click('#retry');await page.click('#back-cargo');await page.click('#cargo-move');await page.click('#to-route');assert.match(await page.locator('#forecast').innerText(),/161/);
@@ -29,10 +29,10 @@ try{
  await page.click('#restart');assert.equal(await page.locator('#counter').innerText(),'0 / 4');await page.reload();await page.locator('#start').waitFor();assert.match(await page.locator('[data-contract="2"]').innerText(),/✓/);
  await page.click('#sound');assert.equal(await page.locator('#sound').getAttribute('aria-pressed'),'true');await page.click('#sound');
  const mobile=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true,reducedMotion:'reduce'});mobile.on('pageerror',e=>issues.push(e.message));
- await mobile.goto(base+'/game/');await mobile.locator('#start').waitFor();await mobile.tap('[data-contract="1"]');await mobile.tap('#cargo-move');await mobile.tap('#to-route');
+ await mobile.goto(base+'/game/lab.html');await mobile.locator('#start').waitFor();await mobile.tap('[data-contract="1"]');await mobile.tap('#cargo-move');await mobile.tap('#to-route');
  for(const j of [0,1])for(let id=1;id<=3;id++)await mobile.tap(`#stop-${j}-${id}`);
  assert.equal(await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await mobile.waitForTimeout(3700);await screenshot(mobile,'mobile');await mobile.tap('#dispatch');assert.equal(await mobile.locator('#pause').innerText(),'Продолжить');await mobile.tap('#finish');assert.match(await mobile.locator('.panel').innerText(),/Контракт выполнен/i);
  await mobile.tap('#restart');assert.equal(await mobile.locator('#counter').innerText(),'0 / 6');
- const blocked=await browser.newPage();await blocked.route('**/game/data/*.json',route=>route.abort());await blocked.goto(base+'/game/');await blocked.locator('#reload').waitFor();assert.match(await blocked.locator('#app').innerText(),/Не удалось/);
+ const blocked=await browser.newPage();await blocked.route('**/game/data/*.json',route=>route.abort());await blocked.goto(base+'/game/lab.html');await blocked.locator('#reload').waitFor();assert.match(await blocked.locator('#app').innerText(),/Не удалось/);
  assert.deepEqual(issues,[]);console.log('Prototype 0.3: three contracts, failure/retry, cargo, hot/cold search, best plan, natural delivery, pause, restart, save, export, touch, reduced motion and network error passed');
 }finally{await browser.close();}
