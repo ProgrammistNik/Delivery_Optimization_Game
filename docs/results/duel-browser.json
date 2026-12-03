@@ -1,0 +1,62 @@
+{
+  "result": "passed",
+  "input": "Pointer, touch and input actions; readonly state snapshots; no state edits",
+  "rounds": [
+    {
+      "round": 1,
+      "hp": 60,
+      "botHp": 40,
+      "status": "playing",
+      "player": 306.18,
+      "bot": 347.48
+    },
+    {
+      "round": 2,
+      "hp": 60,
+      "botHp": 40,
+      "status": "playing",
+      "player": 468,
+      "bot": 468
+    },
+    {
+      "round": 3,
+      "hp": 60,
+      "botHp": 26,
+      "status": "playing",
+      "player": 468.40000000000003,
+      "bot": 491.55999999999995
+    },
+    {
+      "round": 4,
+      "hp": 60,
+      "botHp": 26,
+      "status": "playing",
+      "player": 539.88,
+      "bot": 539.88
+    },
+    {
+      "round": 5,
+      "hp": 60,
+      "botHp": 26,
+      "status": "won",
+      "player": 470.56000000000006,
+      "bot": 470.56000000000006
+    }
+  ],
+  "checks": [
+    "manual cycle",
+    "invalid quantity",
+    "24 manual annealing decisions",
+    "no launch bypass",
+    "natural wave animation",
+    "pause",
+    "victory",
+    "defeat",
+    "rematch",
+    "reload resume",
+    "JSON export",
+    "touch layout",
+    "shared mathematical objective",
+    "no console or HTTP errors"
+  ]
+}

@@ -1,0 +1,3412 @@
+{
+  "scope": "Deterministic software policies, not human playtests. Plan policy enumerates all single swaps to select proposals; this is a strong reference strategy, not an estimate of beginner success.",
+  "seeds": 30,
+  "summary": {
+    "plan": {
+      "matches": 30,
+      "won": 30,
+      "lost": 0,
+      "draw": 0
+    },
+    "first-pair": {
+      "matches": 30,
+      "won": 0,
+      "lost": 30,
+      "draw": 0
+    },
+    "mistakes": {
+      "matches": 30,
+      "won": 0,
+      "lost": 30,
+      "draw": 0
+    }
+  },
+  "records": [
+    {
+      "seed": 1,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 41,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 414.24,
+          "bot": 461.24,
+          "winner": "player",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 535.32,
+          "bot": 535.32,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 432.88,
+          "bot": 432.88,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 544.1999999999999,
+          "bot": 544.1999999999999,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 422.44,
+          "bot": 422.44,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 482.72,
+          "bot": 461.24,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 2,
+          "player": 771.6400000000001,
+          "bot": 535.32,
+          "winner": "bot",
+          "damage": 35
+        },
+        {
+          "round": 3,
+          "player": 437.68000000000006,
+          "bot": 432.88,
+          "winner": "bot",
+          "damage": 11
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 482.72,
+          "bot": 461.24,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 2,
+          "player": 772.78,
+          "bot": 535.32,
+          "winner": "bot",
+          "damage": 35
+        },
+        {
+          "round": 3,
+          "player": 437.68000000000006,
+          "bot": 432.88,
+          "winner": "bot",
+          "damage": 11
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 39,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 299.82,
+          "bot": 344.36,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 456.84,
+          "bot": 456.84,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 366.15999999999997,
+          "bot": 366.15999999999997,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 420.84,
+          "bot": 420.84,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 503.1400000000001,
+          "bot": 503.1400000000001,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 344.36,
+          "bot": 344.36,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 557.44,
+          "bot": 456.84,
+          "winner": "bot",
+          "damage": 25
+        },
+        {
+          "round": 3,
+          "player": 464.56000000000006,
+          "bot": 366.15999999999997,
+          "winner": "bot",
+          "damage": 27
+        },
+        {
+          "round": 4,
+          "player": 467.86,
+          "bot": 420.84,
+          "winner": "bot",
+          "damage": 19
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 355.04,
+          "bot": 344.36,
+          "winner": "bot",
+          "damage": 13
+        },
+        {
+          "round": 2,
+          "player": 624.6400000000001,
+          "bot": 456.84,
+          "winner": "bot",
+          "damage": 32
+        },
+        {
+          "round": 3,
+          "player": 464.56000000000006,
+          "bot": 366.15999999999997,
+          "winner": "bot",
+          "damage": 27
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 40,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 373.98,
+          "bot": 425.48,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 395.76000000000005,
+          "bot": 395.76000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 442.36,
+          "bot": 442.36,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 528.72,
+          "bot": 528.72,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 378.04,
+          "bot": 378.04,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 425.48,
+          "bot": 425.48,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 503.44000000000005,
+          "bot": 395.76000000000005,
+          "winner": "bot",
+          "damage": 28
+        },
+        {
+          "round": 3,
+          "player": 549.28,
+          "bot": 442.36,
+          "winner": "bot",
+          "damage": 26
+        },
+        {
+          "round": 4,
+          "player": 635.5,
+          "bot": 528.72,
+          "winner": "bot",
+          "damage": 24
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 425.48,
+          "bot": 425.48,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 503.44000000000005,
+          "bot": 395.76000000000005,
+          "winner": "bot",
+          "damage": 28
+        },
+        {
+          "round": 3,
+          "player": 549.28,
+          "bot": 442.36,
+          "winner": "bot",
+          "damage": 26
+        },
+        {
+          "round": 4,
+          "player": 635.5,
+          "bot": 528.72,
+          "winner": "bot",
+          "damage": 24
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 14,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 379.20000000000005,
+          "bot": 426.20000000000005,
+          "winner": "player",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 462.48,
+          "bot": 462.48,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 451.12,
+          "bot": 486.40000000000003,
+          "winner": "player",
+          "damage": 16
+        },
+        {
+          "round": 4,
+          "player": 431.88,
+          "bot": 431.88,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 343.18,
+          "bot": 346.84,
+          "winner": "player",
+          "damage": 11
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 476.72,
+          "bot": 426.20000000000005,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 629.32,
+          "bot": 462.48,
+          "winner": "bot",
+          "damage": 32
+        },
+        {
+          "round": 3,
+          "player": 560.32,
+          "bot": 486.40000000000003,
+          "winner": "bot",
+          "damage": 21
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 476.72,
+          "bot": 426.20000000000005,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 647.0800000000002,
+          "bot": 462.48,
+          "winner": "bot",
+          "damage": 33
+        },
+        {
+          "round": 3,
+          "player": 560.32,
+          "bot": 486.40000000000003,
+          "winner": "bot",
+          "damage": 21
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 39,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 290.94,
+          "bot": 334.4,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 436.56,
+          "bot": 436.56,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 422.08000000000004,
+          "bot": 422.08000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 445.08000000000004,
+          "bot": 445.08000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 479.26000000000005,
+          "bot": 479.26000000000005,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 334.4,
+          "bot": 334.4,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 619.7800000000001,
+          "bot": 436.56,
+          "winner": "bot",
+          "damage": 34
+        },
+        {
+          "round": 3,
+          "player": 475.96000000000004,
+          "bot": 422.08000000000004,
+          "winner": "bot",
+          "damage": 20
+        },
+        {
+          "round": 4,
+          "player": 533.32,
+          "bot": 445.08000000000004,
+          "winner": "bot",
+          "damage": 24
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 370.16,
+          "bot": 334.4,
+          "winner": "bot",
+          "damage": 18
+        },
+        {
+          "round": 2,
+          "player": 619.7800000000001,
+          "bot": 436.56,
+          "winner": "bot",
+          "damage": 34
+        },
+        {
+          "round": 3,
+          "player": 475.96000000000004,
+          "bot": 422.08000000000004,
+          "winner": "bot",
+          "damage": 20
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 4,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 297.96,
+          "bot": 341.96000000000004,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 527.16,
+          "bot": 527.16,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 443.08,
+          "bot": 446.8,
+          "winner": "player",
+          "damage": 11
+        },
+        {
+          "round": 4,
+          "player": 518.76,
+          "bot": 530.16,
+          "winner": "player",
+          "damage": 12
+        },
+        {
+          "round": 5,
+          "player": 496.7800000000001,
+          "bot": 504.46000000000004,
+          "winner": "player",
+          "damage": 12
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 49,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 341.96000000000004,
+          "bot": 341.96000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 602.38,
+          "bot": 527.16,
+          "winner": "bot",
+          "damage": 20
+        },
+        {
+          "round": 3,
+          "player": 468.4,
+          "bot": 446.8,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 4,
+          "player": 525.76,
+          "bot": 530.16,
+          "winner": "player",
+          "damage": 11
+        },
+        {
+          "round": 5,
+          "player": 675.24,
+          "bot": 504.46000000000004,
+          "winner": "bot",
+          "damage": 31
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 341.96000000000004,
+          "bot": 341.96000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 602.38,
+          "bot": 527.16,
+          "winner": "bot",
+          "damage": 20
+        },
+        {
+          "round": 3,
+          "player": 501.2800000000001,
+          "bot": 446.8,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 4,
+          "player": 549.46,
+          "bot": 530.16,
+          "winner": "bot",
+          "damage": 13
+        },
+        {
+          "round": 5,
+          "player": 675.24,
+          "bot": 504.46000000000004,
+          "winner": "bot",
+          "damage": 31
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 38,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 317.28000000000003,
+          "bot": 367.88,
+          "winner": "player",
+          "damage": 22
+        },
+        {
+          "round": 2,
+          "player": 499.44000000000005,
+          "bot": 499.44000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 411.4,
+          "bot": 411.4,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 362.15999999999997,
+          "bot": 362.15999999999997,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 342.88000000000005,
+          "bot": 342.88000000000005,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 367.88,
+          "bot": 367.88,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 661.7800000000001,
+          "bot": 499.44000000000005,
+          "winner": "bot",
+          "damage": 30
+        },
+        {
+          "round": 3,
+          "player": 427.48,
+          "bot": 411.4,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 4,
+          "player": 401.91999999999996,
+          "bot": 362.15999999999997,
+          "winner": "bot",
+          "damage": 18
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 369.92,
+          "bot": 367.88,
+          "winner": "bot",
+          "damage": 11
+        },
+        {
+          "round": 2,
+          "player": 661.7800000000001,
+          "bot": 499.44000000000005,
+          "winner": "bot",
+          "damage": 30
+        },
+        {
+          "round": 3,
+          "player": 427.48,
+          "bot": 411.4,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 4,
+          "player": 401.91999999999996,
+          "bot": 362.15999999999997,
+          "winner": "bot",
+          "damage": 18
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 24,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 313.92,
+          "bot": 360.91999999999996,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 532.2,
+          "bot": 532.2,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 348.15999999999997,
+          "bot": 348.15999999999997,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 463.56000000000006,
+          "bot": 489.71999999999997,
+          "winner": "player",
+          "damage": 15
+        },
+        {
+          "round": 5,
+          "player": 451.3,
+          "bot": 451.3,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 439.28,
+          "bot": 360.91999999999996,
+          "winner": "bot",
+          "damage": 25
+        },
+        {
+          "round": 2,
+          "player": 584.02,
+          "bot": 532.2,
+          "winner": "bot",
+          "damage": 18
+        },
+        {
+          "round": 3,
+          "player": 439.96000000000004,
+          "bot": 348.15999999999997,
+          "winner": "bot",
+          "damage": 27
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 439.28,
+          "bot": 360.91999999999996,
+          "winner": "bot",
+          "damage": 25
+        },
+        {
+          "round": 2,
+          "player": 584.02,
+          "bot": 532.2,
+          "winner": "bot",
+          "damage": 18
+        },
+        {
+          "round": 3,
+          "player": 439.96000000000004,
+          "bot": 348.15999999999997,
+          "winner": "bot",
+          "damage": 27
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 27,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 285.54,
+          "bot": 328.04,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 550.6800000000001,
+          "bot": 550.6800000000001,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 479.2,
+          "bot": 479.2,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 473.88,
+          "bot": 482.76,
+          "winner": "player",
+          "damage": 12
+        },
+        {
+          "round": 5,
+          "player": 395.02,
+          "bot": 395.02,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 335.84000000000003,
+          "bot": 328.04,
+          "winner": "bot",
+          "damage": 12
+        },
+        {
+          "round": 2,
+          "player": 592.1200000000001,
+          "bot": 550.6800000000001,
+          "winner": "bot",
+          "damage": 16
+        },
+        {
+          "round": 3,
+          "player": 559.72,
+          "bot": 479.2,
+          "winner": "bot",
+          "damage": 22
+        },
+        {
+          "round": 4,
+          "player": 503.2,
+          "bot": 482.76,
+          "winner": "bot",
+          "damage": 14
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 335.84000000000003,
+          "bot": 328.04,
+          "winner": "bot",
+          "damage": 12
+        },
+        {
+          "round": 2,
+          "player": 623.98,
+          "bot": 550.6800000000001,
+          "winner": "bot",
+          "damage": 20
+        },
+        {
+          "round": 3,
+          "player": 610.6000000000001,
+          "bot": 479.2,
+          "winner": "bot",
+          "damage": 28
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 38,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 282.48,
+          "bot": 328.88000000000005,
+          "winner": "player",
+          "damage": 22
+        },
+        {
+          "round": 2,
+          "player": 547.8000000000001,
+          "bot": 547.8000000000001,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 465.88000000000005,
+          "bot": 465.88000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 393.72,
+          "bot": 393.72,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 356.08000000000004,
+          "bot": 356.08000000000004,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 328.88000000000005,
+          "bot": 328.88000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 572.3800000000001,
+          "bot": 547.8000000000001,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 3,
+          "player": 554.44,
+          "bot": 465.88000000000005,
+          "winner": "bot",
+          "damage": 23
+        },
+        {
+          "round": 4,
+          "player": 560.08,
+          "bot": 393.72,
+          "winner": "bot",
+          "damage": 34
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 328.88000000000005,
+          "bot": 328.88000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 591.7,
+          "bot": 547.8000000000001,
+          "winner": "bot",
+          "damage": 16
+        },
+        {
+          "round": 3,
+          "player": 554.44,
+          "bot": 465.88000000000005,
+          "winner": "bot",
+          "damage": 23
+        },
+        {
+          "round": 4,
+          "player": 560.08,
+          "bot": 393.72,
+          "winner": "bot",
+          "damage": 34
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 28,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 338.40000000000003,
+          "bot": 385.4,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 425.04,
+          "bot": 425.04,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 372.52000000000004,
+          "bot": 372.52000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 524.7600000000001,
+          "bot": 524.7600000000001,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 442.4200000000001,
+          "bot": 451.96000000000004,
+          "winner": "player",
+          "damage": 12
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 385.4,
+          "bot": 385.4,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 674.44,
+          "bot": 425.04,
+          "winner": "bot",
+          "damage": 35
+        },
+        {
+          "round": 3,
+          "player": 486.04,
+          "bot": 372.52000000000004,
+          "winner": "bot",
+          "damage": 29
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 385.4,
+          "bot": 385.4,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 674.44,
+          "bot": 425.04,
+          "winner": "bot",
+          "damage": 35
+        },
+        {
+          "round": 3,
+          "player": 486.04,
+          "bot": 372.52000000000004,
+          "winner": "bot",
+          "damage": 29
+        }
+      ]
+    },
+    {
+      "seed": 12,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 40,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 436.26,
+          "bot": 493.1600000000001,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 407.76,
+          "bot": 407.76,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 353.68,
+          "bot": 353.68,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 414.36,
+          "bot": 414.36,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 451.6,
+          "bot": 451.6,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 12,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 493.1600000000001,
+          "bot": 493.1600000000001,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 489.1,
+          "bot": 407.76,
+          "winner": "bot",
+          "damage": 24
+        },
+        {
+          "round": 3,
+          "player": 383.44,
+          "bot": 353.68,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 4,
+          "player": 630.52,
+          "bot": 414.36,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 12,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 500.12,
+          "bot": 493.1600000000001,
+          "winner": "bot",
+          "damage": 12
+        },
+        {
+          "round": 2,
+          "player": 489.1,
+          "bot": 407.76,
+          "winner": "bot",
+          "damage": 24
+        },
+        {
+          "round": 3,
+          "player": 383.44,
+          "bot": 353.68,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 4,
+          "player": 630.52,
+          "bot": 414.36,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 13,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 38,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 281.64,
+          "bot": 328.64,
+          "winner": "player",
+          "damage": 22
+        },
+        {
+          "round": 2,
+          "player": 402.96,
+          "bot": 402.96,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 470.08000000000004,
+          "bot": 470.08000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 447.96000000000004,
+          "bot": 447.96000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 464.26000000000005,
+          "bot": 464.26000000000005,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 13,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 330.32,
+          "bot": 328.64,
+          "winner": "bot",
+          "damage": 11
+        },
+        {
+          "round": 2,
+          "player": 452.68,
+          "bot": 402.96,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 3,
+          "player": 470.08000000000004,
+          "bot": 470.08000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 522.1,
+          "bot": 447.96000000000004,
+          "winner": "bot",
+          "damage": 22
+        },
+        {
+          "round": 5,
+          "player": 735.36,
+          "bot": 464.26000000000005,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 13,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 376.28000000000003,
+          "bot": 328.64,
+          "winner": "bot",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 452.68,
+          "bot": 402.96,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 3,
+          "player": 470.08000000000004,
+          "bot": 470.08000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 522.1,
+          "bot": 447.96000000000004,
+          "winner": "bot",
+          "damage": 22
+        }
+      ]
+    },
+    {
+      "seed": 14,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 41,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 362.58000000000004,
+          "bot": 404.96000000000004,
+          "winner": "player",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 458.0400000000001,
+          "bot": 458.0400000000001,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 428.20000000000005,
+          "bot": 428.20000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 468.24,
+          "bot": 468.24,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 421.84000000000003,
+          "bot": 421.84000000000003,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 14,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 433.4000000000001,
+          "bot": 404.96000000000004,
+          "winner": "bot",
+          "damage": 16
+        },
+        {
+          "round": 2,
+          "player": 509.14000000000004,
+          "bot": 458.0400000000001,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 3,
+          "player": 656.6800000000001,
+          "bot": 428.20000000000005,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 14,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 493.88,
+          "bot": 404.96000000000004,
+          "winner": "bot",
+          "damage": 25
+        },
+        {
+          "round": 2,
+          "player": 509.14000000000004,
+          "bot": 458.0400000000001,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 3,
+          "player": 656.6800000000001,
+          "bot": 428.20000000000005,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 15,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 40,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 337.32,
+          "bot": 383.12,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 439.9200000000001,
+          "bot": 439.9200000000001,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 354.76,
+          "bot": 354.76,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 535.08,
+          "bot": 535.08,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 514.3600000000001,
+          "bot": 514.3600000000001,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 15,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 426.68000000000006,
+          "bot": 383.12,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 562.54,
+          "bot": 439.9200000000001,
+          "winner": "bot",
+          "damage": 28
+        },
+        {
+          "round": 3,
+          "player": 546.6400000000001,
+          "bot": 354.76,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 15,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 461.12,
+          "bot": 383.12,
+          "winner": "bot",
+          "damage": 24
+        },
+        {
+          "round": 2,
+          "player": 562.54,
+          "bot": 439.9200000000001,
+          "winner": "bot",
+          "damage": 28
+        },
+        {
+          "round": 3,
+          "player": 546.6400000000001,
+          "bot": 354.76,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 16,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 28,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 345.96,
+          "bot": 389.96000000000004,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 495.96000000000004,
+          "bot": 495.96000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 469.24,
+          "bot": 469.24,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 441.12,
+          "bot": 452.04,
+          "winner": "player",
+          "damage": 12
+        },
+        {
+          "round": 5,
+          "player": 446.5,
+          "bot": 446.5,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 16,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 431.36,
+          "bot": 389.96000000000004,
+          "winner": "bot",
+          "damage": 18
+        },
+        {
+          "round": 2,
+          "player": 773.8600000000001,
+          "bot": 495.96000000000004,
+          "winner": "bot",
+          "damage": 35
+        },
+        {
+          "round": 3,
+          "player": 469.24,
+          "bot": 469.24,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 478.6,
+          "bot": 452.04,
+          "winner": "bot",
+          "damage": 15
+        }
+      ]
+    },
+    {
+      "seed": 16,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 431.36,
+          "bot": 389.96000000000004,
+          "winner": "bot",
+          "damage": 18
+        },
+        {
+          "round": 2,
+          "player": 773.8600000000001,
+          "bot": 495.96000000000004,
+          "winner": "bot",
+          "damage": 35
+        },
+        {
+          "round": 3,
+          "player": 469.24,
+          "bot": 469.24,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 478.6,
+          "bot": 452.04,
+          "winner": "bot",
+          "damage": 15
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 29,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 332.7,
+          "bot": 378.8,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 362.04,
+          "bot": 362.04,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 454.12000000000006,
+          "bot": 454.12000000000006,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 455.52000000000004,
+          "bot": 455.52000000000004,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 423.21999999999997,
+          "bot": 424.24,
+          "winner": "player",
+          "damage": 11
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 378.8,
+          "bot": 378.8,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 513.7,
+          "bot": 362.04,
+          "winner": "bot",
+          "damage": 34
+        },
+        {
+          "round": 3,
+          "player": 664.84,
+          "bot": 454.12000000000006,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 378.8,
+          "bot": 378.8,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 513.7,
+          "bot": 362.04,
+          "winner": "bot",
+          "damage": 34
+        },
+        {
+          "round": 3,
+          "player": 664.84,
+          "bot": 454.12000000000006,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 18,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 40,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 388.86,
+          "bot": 441.2,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 423.6,
+          "bot": 423.6,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 392.08,
+          "bot": 392.08,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 437.76,
+          "bot": 437.76,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 412.84000000000003,
+          "bot": 412.84000000000003,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 18,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 441.2,
+          "bot": 441.2,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 552.46,
+          "bot": 423.6,
+          "winner": "bot",
+          "damage": 29
+        },
+        {
+          "round": 3,
+          "player": 504.64000000000004,
+          "bot": 392.08,
+          "winner": "bot",
+          "damage": 28
+        },
+        {
+          "round": 4,
+          "player": 636.4000000000001,
+          "bot": 437.76,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 18,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 441.2,
+          "bot": 441.2,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 552.46,
+          "bot": 423.6,
+          "winner": "bot",
+          "damage": 29
+        },
+        {
+          "round": 3,
+          "player": 504.64000000000004,
+          "bot": 392.08,
+          "winner": "bot",
+          "damage": 28
+        },
+        {
+          "round": 4,
+          "player": 678.8800000000001,
+          "bot": 437.76,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 19,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 12,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 353.16,
+          "bot": 400.52,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 532.44,
+          "bot": 532.44,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 484.36,
+          "bot": 484.36,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 441.24,
+          "bot": 474.24,
+          "winner": "player",
+          "damage": 16
+        },
+        {
+          "round": 5,
+          "player": 459.21999999999997,
+          "bot": 466.66,
+          "winner": "player",
+          "damage": 12
+        }
+      ]
+    },
+    {
+      "seed": 19,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 412.88,
+          "bot": 400.52,
+          "winner": "bot",
+          "damage": 13
+        },
+        {
+          "round": 2,
+          "player": 589.48,
+          "bot": 532.44,
+          "winner": "bot",
+          "damage": 18
+        },
+        {
+          "round": 3,
+          "player": 490.12,
+          "bot": 484.36,
+          "winner": "bot",
+          "damage": 11
+        },
+        {
+          "round": 4,
+          "player": 488.91999999999996,
+          "bot": 474.24,
+          "winner": "bot",
+          "damage": 13
+        },
+        {
+          "round": 5,
+          "player": 578.76,
+          "bot": 466.66,
+          "winner": "bot",
+          "damage": 26
+        }
+      ]
+    },
+    {
+      "seed": 19,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 412.88,
+          "bot": 400.52,
+          "winner": "bot",
+          "damage": 13
+        },
+        {
+          "round": 2,
+          "player": 611.74,
+          "bot": 532.44,
+          "winner": "bot",
+          "damage": 21
+        },
+        {
+          "round": 3,
+          "player": 511.84,
+          "bot": 484.36,
+          "winner": "bot",
+          "damage": 15
+        },
+        {
+          "round": 4,
+          "player": 488.91999999999996,
+          "bot": 474.24,
+          "winner": "bot",
+          "damage": 13
+        }
+      ]
+    },
+    {
+      "seed": 20,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 0,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 348.06000000000006,
+          "bot": 400.40000000000003,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 489,
+          "bot": 489,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 433.72,
+          "bot": 525.4,
+          "winner": "player",
+          "damage": 24
+        },
+        {
+          "round": 4,
+          "player": 494.88000000000005,
+          "bot": 494.88000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 408.34000000000003,
+          "bot": 432.82000000000005,
+          "winner": "player",
+          "damage": 15
+        }
+      ]
+    },
+    {
+      "seed": 20,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 420.9200000000001,
+          "bot": 400.40000000000003,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 2,
+          "player": 652.8400000000001,
+          "bot": 489,
+          "winner": "bot",
+          "damage": 31
+        },
+        {
+          "round": 3,
+          "player": 753.6400000000001,
+          "bot": 525.4,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 20,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 420.9200000000001,
+          "bot": 400.40000000000003,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 2,
+          "player": 699.6400000000001,
+          "bot": 489,
+          "winner": "bot",
+          "damage": 35
+        },
+        {
+          "round": 3,
+          "player": 753.6400000000001,
+          "bot": 525.4,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 21,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 18,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 422.22,
+          "bot": 473.72,
+          "winner": "player",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 424.20000000000005,
+          "bot": 499.9200000000001,
+          "winner": "player",
+          "damage": 23
+        },
+        {
+          "round": 3,
+          "player": 461.91999999999996,
+          "bot": 461.91999999999996,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 404.52,
+          "bot": 404.52,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 482.32,
+          "bot": 482.32,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 21,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 473.72,
+          "bot": 473.72,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 541.06,
+          "bot": 499.9200000000001,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 3,
+          "player": 502.12,
+          "bot": 461.91999999999996,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 4,
+          "player": 561.64,
+          "bot": 404.52,
+          "winner": "bot",
+          "damage": 33
+        }
+      ]
+    },
+    {
+      "seed": 21,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 473.72,
+          "bot": 473.72,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 541.06,
+          "bot": 499.9200000000001,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 3,
+          "player": 502.12,
+          "bot": 461.91999999999996,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 4,
+          "player": 594.7,
+          "bot": 404.52,
+          "winner": "bot",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "seed": 22,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 1,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 350.28,
+          "bot": 403.88,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 503.1600000000001,
+          "bot": 534.6,
+          "winner": "player",
+          "damage": 15
+        },
+        {
+          "round": 3,
+          "player": 461.32000000000005,
+          "bot": 461.32000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 395.03999999999996,
+          "bot": 396.36000000000007,
+          "winner": "player",
+          "damage": 11
+        },
+        {
+          "round": 5,
+          "player": 417.64,
+          "bot": 422.98,
+          "winner": "player",
+          "damage": 12
+        }
+      ]
+    },
+    {
+      "seed": 22,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 444.08000000000004,
+          "bot": 403.88,
+          "winner": "bot",
+          "damage": 18
+        },
+        {
+          "round": 2,
+          "player": 580.3000000000001,
+          "bot": 534.6,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 3,
+          "player": 609.64,
+          "bot": 461.32000000000005,
+          "winner": "bot",
+          "damage": 30
+        }
+      ]
+    },
+    {
+      "seed": 22,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 481.2800000000001,
+          "bot": 403.88,
+          "winner": "bot",
+          "damage": 23
+        },
+        {
+          "round": 2,
+          "player": 580.3000000000001,
+          "bot": 534.6,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 3,
+          "player": 609.64,
+          "bot": 461.32000000000005,
+          "winner": "bot",
+          "damage": 30
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 38,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 272.46,
+          "bot": 319.28,
+          "winner": "player",
+          "damage": 22
+        },
+        {
+          "round": 2,
+          "player": 423.36,
+          "bot": 423.36,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 393.52,
+          "bot": 393.52,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 483.36,
+          "bot": 483.36,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 486.82000000000005,
+          "bot": 486.82000000000005,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 319.28,
+          "bot": 319.28,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 574.6,
+          "bot": 423.36,
+          "winner": "bot",
+          "damage": 32
+        },
+        {
+          "round": 3,
+          "player": 545.32,
+          "bot": 393.52,
+          "winner": "bot",
+          "damage": 33
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 338.6,
+          "bot": 319.28,
+          "winner": "bot",
+          "damage": 15
+        },
+        {
+          "round": 2,
+          "player": 574.6,
+          "bot": 423.36,
+          "winner": "bot",
+          "damage": 32
+        },
+        {
+          "round": 3,
+          "player": 553.96,
+          "bot": 393.52,
+          "winner": "bot",
+          "damage": 34
+        }
+      ]
+    },
+    {
+      "seed": 24,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 22,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 327.72,
+          "bot": 375.32000000000005,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 509.5200000000001,
+          "bot": 509.5200000000001,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 432.4,
+          "bot": 432.4,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 494.4,
+          "bot": 540.3599999999999,
+          "winner": "player",
+          "damage": 17
+        },
+        {
+          "round": 5,
+          "player": 415.3,
+          "bot": 415.3,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 24,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 375.32000000000005,
+          "bot": 375.32000000000005,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 529,
+          "bot": 509.5200000000001,
+          "winner": "bot",
+          "damage": 13
+        },
+        {
+          "round": 3,
+          "player": 503.44000000000005,
+          "bot": 432.4,
+          "winner": "bot",
+          "damage": 22
+        },
+        {
+          "round": 4,
+          "player": 627.94,
+          "bot": 540.3599999999999,
+          "winner": "bot",
+          "damage": 22
+        },
+        {
+          "round": 5,
+          "player": 587.04,
+          "bot": 415.3,
+          "winner": "bot",
+          "damage": 34
+        }
+      ]
+    },
+    {
+      "seed": 24,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 416.12,
+          "bot": 375.32000000000005,
+          "winner": "bot",
+          "damage": 18
+        },
+        {
+          "round": 2,
+          "player": 529,
+          "bot": 509.5200000000001,
+          "winner": "bot",
+          "damage": 13
+        },
+        {
+          "round": 3,
+          "player": 517.84,
+          "bot": 432.4,
+          "winner": "bot",
+          "damage": 24
+        },
+        {
+          "round": 4,
+          "player": 627.94,
+          "bot": 540.3599999999999,
+          "winner": "bot",
+          "damage": 22
+        }
+      ]
+    },
+    {
+      "seed": 25,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 9,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 381.12,
+          "bot": 431.72,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 540.6,
+          "bot": 540.6,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 373.12,
+          "bot": 414.52,
+          "winner": "player",
+          "damage": 18
+        },
+        {
+          "round": 4,
+          "player": 384.96000000000004,
+          "bot": 396.48,
+          "winner": "player",
+          "damage": 13
+        },
+        {
+          "round": 5,
+          "player": 554.02,
+          "bot": 554.02,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 25,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 431.72,
+          "bot": 431.72,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 584.5,
+          "bot": 540.6,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 3,
+          "player": 508.84,
+          "bot": 414.52,
+          "winner": "bot",
+          "damage": 25
+        },
+        {
+          "round": 4,
+          "player": 519.76,
+          "bot": 396.48,
+          "winner": "bot",
+          "damage": 29
+        }
+      ]
+    },
+    {
+      "seed": 25,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 431.72,
+          "bot": 431.72,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 584.5,
+          "bot": 540.6,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 3,
+          "player": 508.84,
+          "bot": 414.52,
+          "winner": "bot",
+          "damage": 25
+        },
+        {
+          "round": 4,
+          "player": 532.24,
+          "bot": 396.48,
+          "winner": "bot",
+          "damage": 31
+        }
+      ]
+    },
+    {
+      "seed": 26,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 27,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 387,
+          "bot": 434,
+          "winner": "player",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 467.88,
+          "bot": 467.88,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 477.64,
+          "bot": 501.52,
+          "winner": "player",
+          "damage": 14
+        },
+        {
+          "round": 4,
+          "player": 426.84000000000003,
+          "bot": 426.84000000000003,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 423.58,
+          "bot": 423.58,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 26,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 434,
+          "bot": 434,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 579.46,
+          "bot": 467.88,
+          "winner": "bot",
+          "damage": 26
+        },
+        {
+          "round": 3,
+          "player": 529.96,
+          "bot": 501.52,
+          "winner": "bot",
+          "damage": 15
+        },
+        {
+          "round": 4,
+          "player": 555.82,
+          "bot": 426.84000000000003,
+          "winner": "bot",
+          "damage": 29
+        }
+      ]
+    },
+    {
+      "seed": 26,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 434,
+          "bot": 434,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 579.46,
+          "bot": 467.88,
+          "winner": "bot",
+          "damage": 26
+        },
+        {
+          "round": 3,
+          "player": 529.96,
+          "bot": 501.52,
+          "winner": "bot",
+          "damage": 15
+        },
+        {
+          "round": 4,
+          "player": 555.82,
+          "bot": 426.84000000000003,
+          "winner": "bot",
+          "damage": 29
+        }
+      ]
+    },
+    {
+      "seed": 27,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 27,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 323.40000000000003,
+          "bot": 372.80000000000007,
+          "winner": "player",
+          "damage": 21
+        },
+        {
+          "round": 2,
+          "player": 421.67999999999995,
+          "bot": 431.76,
+          "winner": "player",
+          "damage": 12
+        },
+        {
+          "round": 3,
+          "player": 430.24,
+          "bot": 430.24,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 448.08,
+          "bot": 448.08,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 457.65999999999997,
+          "bot": 457.65999999999997,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 27,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 386.36,
+          "bot": 372.80000000000007,
+          "winner": "bot",
+          "damage": 13
+        },
+        {
+          "round": 2,
+          "player": 457.05999999999995,
+          "bot": 431.76,
+          "winner": "bot",
+          "damage": 15
+        },
+        {
+          "round": 3,
+          "player": 503.56000000000006,
+          "bot": 430.24,
+          "winner": "bot",
+          "damage": 22
+        },
+        {
+          "round": 4,
+          "player": 544.1800000000001,
+          "bot": 448.08,
+          "winner": "bot",
+          "damage": 25
+        }
+      ]
+    },
+    {
+      "seed": 27,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 389.12,
+          "bot": 372.80000000000007,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 2,
+          "player": 471.76000000000005,
+          "bot": 431.76,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 3,
+          "player": 513.6400000000001,
+          "bot": 430.24,
+          "winner": "bot",
+          "damage": 23
+        },
+        {
+          "round": 4,
+          "player": 544.1800000000001,
+          "bot": 448.08,
+          "winner": "bot",
+          "damage": 25
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 25,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 276.84000000000003,
+          "bot": 323.84000000000003,
+          "winner": "player",
+          "damage": 22
+        },
+        {
+          "round": 2,
+          "player": 412.79999999999995,
+          "bot": 412.79999999999995,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 457.84000000000003,
+          "bot": 473.32000000000005,
+          "winner": "player",
+          "damage": 13
+        },
+        {
+          "round": 4,
+          "player": 467.4,
+          "bot": 467.4,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 452.1400000000001,
+          "bot": 452.1400000000001,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 340.16,
+          "bot": 323.84000000000003,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 2,
+          "player": 566.5600000000001,
+          "bot": 412.79999999999995,
+          "winner": "bot",
+          "damage": 32
+        },
+        {
+          "round": 3,
+          "player": 556.12,
+          "bot": 473.32000000000005,
+          "winner": "bot",
+          "damage": 22
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 340.16,
+          "bot": 323.84000000000003,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 2,
+          "player": 566.5600000000001,
+          "bot": 412.79999999999995,
+          "winner": "bot",
+          "damage": 32
+        },
+        {
+          "round": 3,
+          "player": 572.8,
+          "bot": 473.32000000000005,
+          "winner": "bot",
+          "damage": 24
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 27,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 328.56,
+          "bot": 370.76,
+          "winner": "player",
+          "damage": 20
+        },
+        {
+          "round": 2,
+          "player": 463.43999999999994,
+          "bot": 463.43999999999994,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 433.6,
+          "bot": 445.24,
+          "winner": "player",
+          "damage": 13
+        },
+        {
+          "round": 4,
+          "player": 501.24,
+          "bot": 501.24,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 5,
+          "player": 411.88,
+          "bot": 411.88,
+          "winner": "draw",
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 475.16,
+          "bot": 370.76,
+          "winner": "bot",
+          "damage": 28
+        },
+        {
+          "round": 2,
+          "player": 618.52,
+          "bot": 463.43999999999994,
+          "winner": "bot",
+          "damage": 31
+        },
+        {
+          "round": 3,
+          "player": 457.96000000000004,
+          "bot": 445.24,
+          "winner": "bot",
+          "damage": 13
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 503.84000000000003,
+          "bot": 370.76,
+          "winner": "bot",
+          "damage": 32
+        },
+        {
+          "round": 2,
+          "player": 618.52,
+          "bot": 463.43999999999994,
+          "winner": "bot",
+          "damage": 31
+        }
+      ]
+    },
+    {
+      "seed": 30,
+      "policy": "plan",
+      "status": "won",
+      "hp": 60,
+      "botHp": 17,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 361.92,
+          "bot": 403.04,
+          "winner": "player",
+          "damage": 19
+        },
+        {
+          "round": 2,
+          "player": 500.52,
+          "bot": 500.52,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 3,
+          "player": 504.6400000000001,
+          "bot": 504.6400000000001,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 4,
+          "player": 476.1600000000001,
+          "bot": 494.64000000000004,
+          "winner": "player",
+          "damage": 13
+        },
+        {
+          "round": 5,
+          "player": 471.70000000000005,
+          "bot": 474.64,
+          "winner": "player",
+          "damage": 11
+        }
+      ]
+    },
+    {
+      "seed": 30,
+      "policy": "first-pair",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 403.04,
+          "bot": 403.04,
+          "winner": "draw",
+          "damage": 0
+        },
+        {
+          "round": 2,
+          "player": 556.78,
+          "bot": 500.52,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 3,
+          "player": 505.84000000000003,
+          "bot": 504.6400000000001,
+          "winner": "bot",
+          "damage": 11
+        },
+        {
+          "round": 4,
+          "player": 514.3,
+          "bot": 494.64000000000004,
+          "winner": "bot",
+          "damage": 14
+        },
+        {
+          "round": 5,
+          "player": 551.64,
+          "bot": 474.64,
+          "winner": "bot",
+          "damage": 22
+        }
+      ]
+    },
+    {
+      "seed": 30,
+      "policy": "mistakes",
+      "status": "lost",
+      "hp": 0,
+      "botHp": 60,
+      "rounds": [
+        {
+          "round": 1,
+          "player": 437.48,
+          "bot": 403.04,
+          "winner": "bot",
+          "damage": 17
+        },
+        {
+          "round": 2,
+          "player": 556.78,
+          "bot": 500.52,
+          "winner": "bot",
+          "damage": 19
+        },
+        {
+          "round": 3,
+          "player": 505.84000000000003,
+          "bot": 504.6400000000001,
+          "winner": "bot",
+          "damage": 11
+        },
+        {
+          "round": 4,
+          "player": 514.3,
+          "bot": 494.64000000000004,
+          "winner": "bot",
+          "damage": 14
+        }
+      ]
+    }
+  ]
+}
