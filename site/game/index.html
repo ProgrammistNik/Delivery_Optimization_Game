@@ -1,13 +1,4 @@
 <!doctype html>
 <html lang="ru">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#081a23"><title>Точная доставка: Разлом</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="raid/raid.css?v=0.5"></head>
-<body>
-<a class="brand" href="../">ТОЧНАЯ ДОСТАВКА <span>/ РАЗЛОМ</span></a>
-<div class="tools"><button id="sound" aria-pressed="false">Звук выкл.</button><button id="pause" aria-label="Пауза">Ⅱ</button></div>
-<main class="stage"><canvas id="field" aria-label="Поле боя. Движение WASD или стрелками, пробел рывок, Q защитный импульс, E эвакуация."></canvas></main>
-<div id="hud"><div class="hud-box"><div class="hud-label">Броня вездехода</div><strong id="hp">100 / 100</strong><div class="hp-line"><i id="hp-fill"></i></div><div class="drone-status" id="drones"></div></div><div class="hud-box objective"><div class="hud-label" id="timer"></div><strong id="objective"></strong><span class="hud-label">Добыча <b id="loot">0</b></span></div></div>
-<div id="message" role="status" aria-live="polite"></div>
-<div id="controls"><div id="stick" class="joystick" role="group" aria-label="Стик движения"><i></i></div><div class="abilities"><button id="dash"><b>⤴</b><span>Рывок<small id="dash-time">Пробел</small></span></button><button id="pulse"><b>◎</b><span>Импульс<small id="pulse-count">Q</small></span></button></div><button id="extract" class="primary">E · Эвакуироваться</button></div>
-<div id="overlay"></div>
-<script type="module" src="raid/raid.js?v=0.5"></script>
-</body></html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1c27"><title>Точная доставка · Дуэль дронов</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="duel/duel.css?v=0.6"></head>
+<body><header class="top"><a href="../prototype.html" class="brand">ТОЧНАЯ ДОСТАВКА <span>/ ДУЭЛЬ ДРОНОВ</span></a><button id="sound" aria-pressed="false">Звук выкл.</button></header><main id="app"></main><script type="module" src="duel/duel.js?v=0.6"></script></body></html>
