@@ -32,7 +32,19 @@
       "site/assets/screens/tactics-v12-mobile.jpg"
     ]
   },
-  "liveVerification": "pending",
+  "liveVerification": {
+    "url": "https://programmistnik.github.io/Delivery_Optimization_Game/game/",
+    "pagesCommit": "faf8558e782b0127a096ae0fdf29de895aa09a11",
+    "status": "built",
+    "fullGuidedPlaythrough": "won",
+    "checks": [
+      "supply cycle and quantity entered via visible controls",
+      "two route swaps confirmed",
+      "flight completed successfully",
+      "tutorial completion and next mission unlock survive reload",
+      "no console errors or warnings"
+    ]
+  },
   "limitations": [
     "No independent novice playtest",
     "Guided clicks are not proof of understanding",
