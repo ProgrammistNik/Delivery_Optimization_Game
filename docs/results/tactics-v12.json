@@ -1,0 +1,41 @@
+{
+  "version": "0.12.0",
+  "date": "2026-12-06",
+  "automated": {
+    "passed": 57,
+    "command": "npm test"
+  },
+  "manual": {
+    "browser": "in-app browser",
+    "checks": [
+      "goal briefing before supply",
+      "one highlighted supply card per step",
+      "invalid quantity corrected without reset",
+      "Enter submits quantity",
+      "result shows saved energy and new launch times",
+      "route selection using both list and map",
+      "one confirmed improving swap for each squad",
+      "launch switches to flight controls",
+      "pause and resume after tutorial",
+      "tutorial completed: six rescued, 43.0 energy, 36.3 seconds",
+      "new tutorial primary despite old saved progress",
+      "skip guidance preserves normal control access",
+      "independent second mission opens normally",
+      "mobile 390x844 without horizontal overflow",
+      "mobile launch scrolls field to y=62",
+      "no console errors or warnings"
+    ],
+    "knownSolutions": true,
+    "stateInjection": false,
+    "screenshots": [
+      "site/assets/screens/tactics-v12-guide.jpg",
+      "site/assets/screens/tactics-v12-mobile.jpg"
+    ]
+  },
+  "liveVerification": "pending",
+  "limitations": [
+    "No independent novice playtest",
+    "Guided clicks are not proof of understanding",
+    "No confirmed instructor acceptance"
+  ]
+}
