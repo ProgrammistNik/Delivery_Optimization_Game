@@ -1,4 +1,4 @@
-import {HOME,TARGETS,NAMES,ZONES,zoneAt} from './engine.js?v=0.10.1';
+import {HOME,TARGETS,NAMES,ZONES,zoneAt} from './engine.js?v=0.11.0';
 const C=['#ffb45c','#6bd3ed'];
 const TAU=Math.PI*2;
 let labelScale=1;
@@ -6,6 +6,21 @@ function circle(c,p,r,color){c.fillStyle=color;c.beginPath();c.arc(...p,r,0,TAU)
 function path(c,ps,color,width,dash=[]){c.strokeStyle=color;c.lineWidth=width;c.setLineDash(dash);c.beginPath();ps.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.stroke();c.setLineDash([]);}
 function text(c,s,p,size=13,color='#d7e8e9'){c.font=`600 ${Math.max(14,size<=14?size*labelScale:size)}px Golos,sans-serif`;c.fillStyle=color;c.textAlign='center';c.fillText(s,...p);}
 function block(c,x,y,w,h){c.fillStyle='#77939c2a';c.fillRect(x+6,y+8,w,h);c.fillStyle='#2d4559';c.fillRect(x,y,w,h);c.fillStyle='#456078';c.fillRect(x,y,w,h-8);c.fillStyle='#7497a6';c.fillRect(x+7,y+6,w-14,4);}
+function supplyMap(c,s,clock,compact){
+ const sources=[[160,170],[160,470]],destinations=[[840,170],[840,470]],labels=[[490,130],[420,305],[620,330],[490,510]];
+ text(c,'ПОДВОЗ К ОТРЯДАМ',[500,48],compact?30:24,'#edf6ff');
+ text(c,s.supplyLocked?'План отправлен: время вылета изменилось':'Выбирай направления в панели снабжения',[500,90],compact?24:16,'#bdcfdd');
+ for(let id=0;id<4;id++){
+  const i=Math.floor(id/2),j=id%2,q=s.x[i][j],k=s.supplyDraft.cells.indexOf(id),selected=k>=0,color=selected?(k%2?'#ffb45c':'#a0f1b8'):'#7993a6';
+  path(c,[sources[i],destinations[j]],color,selected?5:2,q?[]:[7,7]);
+  if(q){const t=(clock*.12+id*.23)%1;circle(c,[sources[i][0]+680*t,sources[i][1]+(destinations[j][1]-sources[i][1])*t],5,color);}
+  const [x,y]=labels[id];c.fillStyle='#122537';c.beginPath();c.roundRect(x-85,y-25,170,50,12);c.fill();
+  text(c,`${selected?(k%2?'− ':'+ '):''}${q} × ${s.config.cost[i][j]}`,[x,y+7],compact?28:23,color);
+ }
+ sources.forEach((p,i)=>{circle(c,p,43,'#304d65');text(c,i?'Ю':'С',[p[0],p[1]+9],28);text(c,`${s.config.supply[i]} батарей`,[p[0],p[1]+80],compact?27:18);});
+ destinations.forEach((p,j)=>{circle(c,p,43,C[j]);text(c,j?'Б':'А',[p[0],p[1]+9],28,'#152c40');text(c,`${s.config.demand[j]} батарей`,[p[0],p[1]+80],compact?27:18,C[j]);});
+ text(c,s.supplyLocked?`Вылет: Альфа ${s.units[0].ready} с · Бета ${s.units[1].ready} с`:'Количество × тариф · зелёный + · оранжевый −',[500,610],compact?26:17,'#d7e8e9');
+}
 export function render(canvas,s,clock,menu){
  const c=canvas.getContext('2d'),rect=canvas.getBoundingClientRect(),ratio=Math.min(devicePixelRatio||1,2);
  labelScale=rect.width<600?1000/rect.width:1;const compact=rect.width<600;
@@ -13,6 +28,7 @@ export function render(canvas,s,clock,menu){
  c.setTransform(w/1000,0,0,h/640,0,0);c.lineCap='round';c.lineJoin='round';
  c.fillStyle='#182c41';c.fillRect(0,0,1000,640);
  const g=c.createLinearGradient(0,0,1000,640);g.addColorStop(0,'#153448');g.addColorStop(.55,'#263a52');g.addColorStop(1,'#342f4b');c.fillStyle=g;c.fillRect(0,0,1000,640);
+ if(s.supplyDraft&&!menu){supplyMap(c,s,clock,compact);return;}
  path(c,[[0,95],[180,100],[290,70],[420,100],[650,55],[1000,85]],'#101e31',40);path(c,[[0,95],[180,100],[290,70],[420,100],[650,55],[1000,85]],'#254a62',27);
  path(c,[[0,565],[290,590],[440,550],[700,585],[1000,560]],'#18243b',35);
  for(let i=0;i<70;i++){const x=(i*173)%1000,y=(i*91)%640;circle(c,[x,y],i%3+1,'#7ba1b536');}
@@ -33,11 +49,6 @@ export function render(canvas,s,clock,menu){
   path(c,ps,C[u.j]+(u.j===s.selected?'c0':'55'),u.j===s.selected?2.5:1.5,[7,7]);
  }
  if(s.preview){const u=s.units[s.preview.j];path(c,[u.p,...s.preview.route.map(id=>TARGETS[u.j][id]),HOME[u.j]],'#bff5b1',4,[12,5]);text(c,'ПУНКТИР: ПРОСМОТР ОБМЕНА',[500,70],13,'#bff5b1');}
- if(s.supplyDraft){
-  const sources=[[40,105],[40,535]];
-  sources.forEach((p,i)=>{circle(c,p,17,'#91aeb6');text(c,i?'Ю':'С',[p[0],p[1]+5],13,'#102235');s.supplyDraft.x[i].forEach((q,j)=>{if(q){path(c,[p,HOME[j]],C[j],Math.max(1,q*.6),[4,4]);text(c,String(q),[(p[0]+HOME[j][0])/2+20,(p[1]+HOME[j][1])/2],16,C[j]);}});});
-  text(c,'ПРОСМОТР ПОСТАВОК',[500,70],13,'#bff5b1');
- }
  TARGETS.forEach((row,j)=>row.forEach((p,i)=>{
   const u=s.units[j],done=u.visited.includes(i),next=u.route[0]===i;
   circle(c,[p[0]+3,p[1]+8],23,'#4e79822a');circle(c,p,next?25:21,done?'#24473e':'#18374b');

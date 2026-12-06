@@ -1,4 +1,4 @@
-import {transport} from '../solver/transport.js';
+import {pivot} from './supply.js?v=0.11.0';
 import {accept} from '../solver/anneal.js';
 import {rng} from '../solver/model.js';
 export const copy=v=>structuredClone(v);
@@ -9,32 +9,34 @@ export const NAMES=[['Приют','Обсерватория','Мост'],['До�
 export const ZONES=[{p:[420,240],r:105,period:10,offset:2},{p:[720,350],r:115,period:12,offset:0},{p:[450,460],r:90,period:11,offset:5}];
 export const COST=[[4,7],[6,3]];
 export const MISSIONS=[
- {name:'Первый вылет',subtitle:'Вывези шесть групп. Начни с одного обмена остановок.',budget:140,offset:0,cost:COST,level:1,routes:[[2,0,1],[2,0,1]],hint:true},
- {name:'Последний аккумулятор',subtitle:'Энергии мало. Сэкономь на подвозе и проложи путь вне импульсов.',budget:95.4,offset:0,cost:COST,level:1,routes:[[0,1,2],[0,2,1]],hint:false},
- {name:'Смена ветра',subtitle:'Тарифы и время импульсов изменились. Старый план больше не подходит.',budget:61.4,offset:4,cost:[[1,2],[2,8]],level:7,routes:[[0,2,1],[1,0,2]],hint:false}
+ {name:'Первый вылет',subtitle:'Вывези шесть групп. Начни с одного обмена остановок.',budget:140,offset:0,cost:COST,supply:[8,6],demand:[7,7],level:1,routes:[[2,0,1],[2,0,1]],hint:true},
+ {name:'Последний аккумулятор',subtitle:'Энергии мало. Сэкономь на подвозе и проложи путь вне импульсов.',budget:95.4,offset:0,cost:COST,supply:[8,6],demand:[7,7],level:1,routes:[[0,1,2],[0,2,1]],hint:false},
+ {name:'Смена ветра',subtitle:'Тарифы и время импульсов изменились. Старый план больше не подходит.',budget:61.4,offset:4,cost:[[1,2],[2,8]],supply:[9,5],demand:[6,8],level:6,routes:[[0,2,1],[1,0,2]],hint:false}
 ];
 export function zoneAt(zone,time){return {...zone,p:[zone.p[0]+Math.sin(time*.23)*45,zone.p[1]+Math.sin(time*.19)*25],phase:(time+zone.offset)%zone.period};}
 export function dangerAt(p,time){return ZONES.reduce((v,z)=>{const a=zoneAt(z,time);return v+(dist(a.p,p)<a.r&&a.phase<3?1:0);},0);}
 export function readiness(x){return [Math.max(x[0][0]?1:0,x[1][0]?8:0),Math.max(x[0][1]?2:0,x[1][1]?11:0)];}
-export function matrix(level){return [[level,8-level],[7-level,level-1]];}
+export function matrix(level,supply=[8,6],demand=[7,7]){return [[level,supply[0]-level],[demand[0]-level,supply[1]-demand[0]+level]];}
 export function shipmentCost(x,cost=COST){return x.flatMap((r,i)=>r.map((q,j)=>q*cost[i][j])).reduce((a,b)=>a+b,0);}
 export function create(mission=0){
- const config=copy(MISSIONS[mission]??MISSIONS[0]),x=matrix(config.level);
+ const config=copy(MISSIONS[mission]??MISSIONS[0]),x=matrix(config.level,config.supply,config.demand);
  return {mission,config,time:0,scans:8,supplyLocked:false,phase:'playing',paused:true,x,energy:config.budget-shipmentCost(x,config.cost),shield:Math.max(0,100-shipmentCost(x,config.cost)),selected:0,heat:mission===0?18:.01,step:0,best:null,last:null,preview:null,history:[],effects:[],shots:[],saved:0,
  units:HOME.map((p,j)=>({j,p:[...p],hp:50,route:[...config.routes[j]],visited:[],wait:0,ready:readiness(x)[j],returned:false,fire:0,carry:0})),
  enemies:[{p:[550,240],hp:28,fire:0},{p:[780,440],hp:32,fire:0}],pulseIds:[-1,-1,-1],loss:''};
 }
-export function supplyPreview(s,level){
- if(!Number.isInteger(level)||level<1||level>7)return null;
- const z=copy(s);z.x=matrix(level);z.energy=z.config.budget-shipmentCost(z.x,z.config.cost);z.units.forEach((u,j)=>u.ready=readiness(z.x)[j]);
- return {x:z.x,level,cost:shipmentCost(z.x,z.config.cost),ready:z.units.map(u=>u.ready),energy:z.energy,flight:forecast(z).energy};
+export function commitSupply(s,cells,quantity){
+ if(s.time>0||s.phase!=='playing'||s.supplyLocked)return {ok:false,error:'Подвоз уже отправлен. Его нельзя изменить в этой попытке.'};
+ const move=pivot(s.x,s.config.cost,cells,quantity);if(!move.ok)return move;
+ const before=copy(s.x),beforeCost=shipmentCost(before,s.config.cost),beforeReady=s.units.map(u=>u.ready);
+ s.x=move.x;s.energy=s.config.budget-shipmentCost(s.x,s.config.cost);s.shield=Math.max(0,100-shipmentCost(s.x,s.config.cost));s.units.forEach((u,j)=>u.ready=readiness(s.x)[j]);s.best=null;s.preview=null;s.supplyLocked=true;
+ s.history.push({method:'transport',before,x:copy(s.x),delta:s.x[0][0]-before[0][0],cost:shipmentCost(s.x,s.config.cost),beforeCost,beforeReady,ready:s.units.map(u=>u.ready),pivot:move,time:s.time});
+ return move;
 }
-export function applySupply(s,level=s.x[0][0]===7?1:7){
- if(s.time>0||s.phase!=='playing'||s.supplyLocked||level===s.x[0][0])return false;
- const p=supplyPreview(s,level);if(!p)return false;
- const before=copy(s.x),delta=level-s.x[0][0];s.x=p.x;s.energy=p.energy;s.shield=Math.max(0,100-p.cost);s.units.forEach((u,j)=>u.ready=p.ready[j]);s.best=null;s.preview=null;
- const solver=transport([8,6],[7,7],s.config.cost,matrix(s.config.level));
- s.supplyLocked=true;s.history.push({method:'transport',before,x:copy(s.x),delta,cost:p.cost,pivot:solver.log.at(-1),time:s.time});return true;
+export function applySupply(s,level){
+ const enter=s.x.flat().indexOf(0);if(enter<0)return false;
+ const cells=[enter,enter^1,enter^3,enter^2],quantity=Math.min(s.x.flat()[cells[1]],s.x.flat()[cells[3]]),target=s.x[0][0]+(cells.indexOf(0)%2?-quantity:quantity);
+ if(level!==undefined&&level!==target)return false;
+ return commitSupply(s,cells,quantity).ok;
 }
 function flightRate(s,p,time){return .55+dangerAt(p,time+s.config.offset)*4+s.enemies.reduce((v,e)=>v+(dist(e.p,p)<130?.3:0),0);}
 function advance(u,time,dt){

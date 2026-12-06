@@ -1,0 +1,80 @@
+{
+  "version": "0.11.0",
+  "date": "2026-12-06",
+  "automated": {
+    "command": "npm test",
+    "passed": 57
+  },
+  "manual": {
+    "browser": "in-app browser",
+    "stateInjection": false,
+    "knownSolutions": true,
+    "operations": [
+      {
+        "mission": 1,
+        "cycle": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "theta": 6,
+        "saved": 6,
+        "energy": 8.8,
+        "time": 44.6,
+        "routeSwaps": 0
+      },
+      {
+        "mission": 2,
+        "cycle": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "theta": 6,
+        "saved": 6,
+        "energy": 0.3,
+        "time": 36.3,
+        "routeSwaps": 2
+      },
+      {
+        "mission": 3,
+        "cycle": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "theta": 5,
+        "saved": 6,
+        "energy": 0.7,
+        "time": 33.0,
+        "routeSwaps": 3
+      }
+    ],
+    "checks": [
+      "diagonal rejected without changing plan",
+      "partial theta rejected with explanation",
+      "old theta 6 rejected in changed mission; theta 5 accepted",
+      "Enter submits quantity",
+      "both cycle directions accepted",
+      "transport report shows actual cycle and costs",
+      "retry resets supply",
+      "390x844 viewport: document width 390",
+      "no console errors or warnings"
+    ],
+    "screenshots": [
+      "site/assets/screens/tactics-v11-supply.jpg",
+      "site/assets/screens/tactics-v11-mobile.jpg"
+    ]
+  },
+  "limits": [
+    "No independent novice playtest",
+    "No physical phone test",
+    "Small 2x2 basis only",
+    "Known manual solutions do not establish enjoyment",
+    "No instructor acceptance confirmed"
+  ],
+  "liveVerification": "pending publication"
+}

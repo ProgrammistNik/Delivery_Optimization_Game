@@ -44,11 +44,11 @@ test('search budget survives reheating and pausing; delivered supply cannot be u
 });
 
 test('taking the cheapest transport cell first consumes capacity needed by the other squad',()=>{
- const s=create(2),supply=[8,6],demand=[7,7],x=[[0,0],[0,0]];
+ const s=create(2),supply=[...s.config.supply],demand=[...s.config.demand],x=[[0,0],[0,0]];
  const cells=s.config.cost.flatMap((r,i)=>r.map((cost,j)=>({i,j,cost}))).sort((a,b)=>a.cost-b.cost);
  for(const {i,j} of cells){const q=Math.min(supply[i],demand[j]);x[i][j]=q;supply[i]-=q;demand[j]-=q;}
- assert.deepEqual(x,[[7,1],[0,6]]);assert.equal(shipmentCost(x,s.config.cost),57);
- applySupply(s,1);assert.deepEqual(s.x,[[1,7],[6,0]]);assert.equal(shipmentCost(s.x,s.config.cost),27);
+ assert.deepEqual(x,[[6,3],[0,5]]);assert.equal(shipmentCost(x,s.config.cost),52);
+ applySupply(s,1);assert.deepEqual(s.x,[[1,8],[5,0]]);assert.equal(shipmentCost(s.x,s.config.cost),27);
  assert.equal(finish(create(2)).phase,'lost');
 });
 
@@ -56,4 +56,36 @@ test('final mission also requires escaping a local minimum after the obvious bet
  const s=create(2);applySupply(s,1);swap(s,1,1,0);assert.ok(forecast(s).energy>s.energy);
  for(let j=0;j<2;j++)for(const [a,b] of [[0,1],[0,2],[1,2]])assert.ok(previewSwap(s,j,a,b).delta>=-1e-8);
  s.heat=18;s.step=0;assert.ok(swap(s,0,1,2).accepted);assert.ok(swap(s,0,0,2).accepted);assert.equal(finish(s).phase,'won');
+});
+
+import {commitSupply} from '../site/game/tactics/engine.js';
+import {inspectCycle,pivot} from '../site/game/tactics/supply.js';
+test('manual cycles work in both directions and preserve all stock and demand',()=>{
+ for(const ids of [[3,2,0,1],[3,1,0,2]]){
+  const s=create();for(let n=1;n<4;n++)assert.deepEqual(inspectCycle(s.x,ids.slice(0,n)),{ok:true,complete:false});
+  const move=commitSupply(s,ids,6);assert.ok(move.ok);assert.deepEqual(s.x,[[7,1],[0,6]]);assert.equal(move.change,-36);assert.equal(move.unitDelta,-6);
+  assert.deepEqual(move.beforePotentials,{u:[0,2],v:[4,7],reduced:[[0,0],[0,-6]]});assert.ok(move.afterPotentials.reduced.flat().every(v=>v>=0));
+  assert.deepEqual(s.x.map(r=>r.reduce((a,b)=>a+b)),s.config.supply);assert.deepEqual([s.x[0][0]+s.x[1][0],s.x[0][1]+s.x[1][1]],s.config.demand);
+  const saved=copy(s);assert.equal(commitSupply(s,[2,3,1,0],6).ok,false);assert.deepEqual(s,saved);
+ }
+});
+test('invalid and incomplete supply moves preserve the entire game state',()=>{
+ for(const [ids,q] of [[[0],6],[[3,0],6],[[3,2,3],6],[[3,2],6],[[3,2,0,1],0],[[3,2,0,1],2.5],[[3,2,0,1],5],[[3,2,0,1],7]]){
+  const s=create(),before=copy(s);assert.equal(commitSupply(s,ids,q).ok,false);assert.deepEqual(s,before);
+ }
+ const s=create();resume(s);tick(s);const before=copy(s);assert.equal(commitSupply(s,[3,2,0,1],6).ok,false);assert.deepEqual(s,before);
+});
+test('changed stock requires a new theta, not the memorized tutorial answer',()=>{
+ for(const ids of [[2,3,1,0],[2,0,1,3]]){
+  const s=create(2),before=copy(s);assert.equal(commitSupply(s,ids,6).ok,false);assert.deepEqual(s,before);
+  const move=commitSupply(s,ids,5);assert.ok(move.ok);assert.equal(move.change,-25);assert.deepEqual(s.x,[[1,8],[5,0]]);assert.deepEqual(s.units.map(u=>u.ready),[8,2]);
+  s.units[0].route=[2,1,0];s.units[1].route=[0,1,2];assert.equal(finish(s).phase,'won');
+ }
+});
+test('manual pivot optimum agrees with exhaustive feasible integer supply plans',()=>{
+ for(let mission=0;mission<3;mission++){
+  const s=create(mission),ids=mission===2?[2,3,1,0]:[3,2,0,1],move=pivot(s.x,s.config.cost,ids,mission===2?5:6),costs=[];
+  for(let q=0;q<=s.config.supply[0];q++){const x=matrix(q,s.config.supply,s.config.demand);if(x.flat().every(n=>n>=0))costs.push(shipmentCost(x,s.config.cost));}
+  assert.equal(shipmentCost(move.x,s.config.cost),Math.min(...costs));
+ }
 });
