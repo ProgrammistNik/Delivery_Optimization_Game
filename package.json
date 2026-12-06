@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/engine.test.js app/tests/optimizer.test.js tests/session.test.js tests/cooling.test.js tests/raid.test.js tests/duel.test.js",
+    "test": "node --test tests/engine.test.js app/tests/optimizer.test.js tests/session.test.js tests/cooling.test.js tests/raid.test.js tests/duel.test.js tests/tactics.test.js",
     "test:browser": "node tests/browser.mjs",
     "test:prototype": "node tests/prototype.mjs",
     "build:game": "node scripts/build-game.mjs",
