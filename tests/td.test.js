@@ -19,7 +19,7 @@ test('construction and upgrades enforce economy and phase and change route deman
 });
 
 test('supply changes physical loading, route membership and deliveries',()=>{
-  const s=setup(),before=E.loadingTime(s),routes=E.clone(s.routes);simplex(s);assert.ok(E.loadingTime(s)<before);assert.notDeepEqual(s.routes,routes);for(let i=0;i<2;i++)for(const d of E.trip(s,i).deliveries)assert.equal(d.quantity,s.x[i][s.towers.findIndex(t=>t.id===d.id)]*3);balance(s);
+  const s=setup(),before=E.loadingTime(s),routes=E.clone(s.routes);simplex(s);assert.ok(E.loadingTime(s)<before);assert.notDeepEqual(s.routes,routes);for(let i=0;i<2;i++)for(const d of E.trip(s,i).deliveries)assert.equal(d.quantity,s.x[i][s.towers.findIndex(t=>t.id===d.id)]*2);balance(s);
 });
 
 test('annealing uses true acceptance, cooling, budget and separately retained best',()=>{
@@ -43,4 +43,16 @@ test('good supply wins campaign while identical unoptimized build policy loses',
 
 test('combat timestep, restart checkpoint and terminal states are stable',()=>{
   const s=setup();optimize(s);const checkpoint=E.clone(s),a=E.clone(s),b=E.clone(s),c=E.clone(s);E.launch(a);E.launch(b);E.launch(c);E.tick(a,200);while(b.phase==='battle')E.tick(b,.05);let f=0;while(c.phase==='battle')E.tick(c,[.016,.031,.009,.048][f++%4]);assert.equal(c.hp,a.hp);assert.equal(c.coins,a.coins);assert.equal(c.waveKills,a.waveKills);assert.equal(a.hp,b.hp);assert.equal(a.coins,b.coins);assert.equal(a.waveKills,b.waveKills);assert.deepEqual(s,checkpoint);const weak=E.create();E.build(weak,11,'frost');weak.wave=5;play(weak);assert.equal(weak.phase,'lost');assert.equal(weak.hp,0);assert.equal(E.next(weak),false);
+});
+
+test('neutral and worse transport pivots are legal and preserve physical balances',()=>{
+  const s=setup();simplex(s);const p=[0,1].flatMap(i=>s.towers.map((_,j)=>E.supplyInfo(s,i,j))).find(p=>p?.change>0);assert.ok(p);const before=E.supplyCost(s);assert.ok(E.pivot(s,p.i,p.j));assert.ok(E.supplyCost(s)>before);balance(s);
+  const neutral=setup();neutral.cost=neutral.cost.map(r=>r.map(()=>4));const zero=[0,1].flatMap(i=>neutral.towers.map((_,j)=>E.supplyInfo(neutral,i,j))).find(Boolean);assert.equal(zero.delta,0);assert.ok(E.pivot(neutral,zero.i,zero.j));balance(neutral);
+  for(let k=0;k<200;k++){const moves=[0,1].flatMap(i=>s.towers.map((_,j)=>E.supplyInfo(s,i,j))).filter(Boolean),move=moves[k%moves.length];assert.ok(E.pivot(s,move.i,move.j));balance(s);}
+  for(const [i,j] of [[-1,0],[2,0],[0,-1],[0,999],[0,1.5]])assert.equal(E.pivot(s,i,j),null);
+});
+
+test('player can apply unchanged and worse hand-built routes, but not incomplete or duplicate stops',()=>{
+  const s=E.create();s.wave=2;s.coins=10000;for(let p=0;p<8;p++)E.build(s,p,['gun','mortar','frost'][p%3]);assert.ok(E.setRoute(s,1,[2,4,1,3]));const before=E.routeValue(s),budget=s.search;assert.ok(E.setRoute(s,1,[2,4,1,3]));assert.equal(E.routeValue(s),before);assert.ok(E.setRoute(s,1,[2,1,4,3]));assert.ok(E.routeValue(s)>before);assert.equal(s.search,budget);balance(s);
+  const stable=E.clone(s);for(const route of [[2,1],[2,2,4,3],[2,1,4,999]]){assert.equal(E.setRoute(s,1,route),false);assert.deepEqual(s,stable);}E.restore(s);assert.equal(E.routeValue(s),before);E.launch(s);assert.equal(E.setRoute(s,1,[2,4,1,3]),false);
 });

@@ -6,9 +6,9 @@ export const ROAD=[[0,120],[250,120],[250,380],[540,380],[540,140],[800,140],[80
 export const PADS=[[150,200],[330,180],[165,330],[350,300],[450,460],[620,300],[630,70],[725,220],[880,300],[720,440],[900,445],[445,65]];
 export const SOURCES=[[55,550],[940,65]];
 export const TYPES={
-  gun:{name:'Пушка',cost:42,damage:9,rate:.7,range:145,color:'#eec572',demand:3,about:'Быстро стреляет в одну цель. Слаба против брони.'},
-  mortar:{name:'Миномёт',cost:70,damage:21,rate:2.2,range:175,color:'#ed9274',demand:4,about:'Взрыв по группе. Пробивает броню, но стреляет медленно.'},
-  frost:{name:'Криобашня',cost:55,damage:3,rate:1.15,range:145,color:'#8bdde7',demand:2,about:'Замедляет врага на 45%. Помогает другим башням.'}
+  gun:{name:'Пушка',cost:42,damage:6.5,rate:.7,range:145,color:'#eec572',demand:3,about:'Быстро стреляет в одну цель. Слаба против брони.'},
+  mortar:{name:'Миномёт',cost:70,damage:15,rate:2.2,range:175,color:'#ed9274',demand:4,about:'Взрыв по группе. Пробивает броню, но стреляет медленно.'},
+  frost:{name:'Криобашня',cost:55,damage:2.2,rate:1.15,range:145,color:'#8bdde7',demand:2,about:'Замедляет врага на 45%. Помогает другим башням.'}
 };
 export const WAVES=[
   {name:'Разведчики',brief:'Небольшой отряд. Пушка у первого поворота успеет встретить его несколько раз.',count:9,gap:2.1,hp:24,speed:45,bonus:55,weather:'Западные дороги открыты'},
@@ -23,7 +23,7 @@ export const ROAD_LENGTH=ROAD.slice(1).reduce((n,p,i)=>n+dist(ROAD[i],p),0);
 export function roadPoint(distance){for(let i=1;i<ROAD.length;i++){const d=dist(ROAD[i-1],ROAD[i]);if(distance<=d)return ROAD[i-1].map((v,k)=>v+(ROAD[i][k]-v)*distance/d);distance-=d;}return ROAD.at(-1);}
 export const demand=t=>TYPES[t.type].demand+t.level-1;
 export const stats=t=>({...TYPES[t.type],damage:TYPES[t.type].damage*(1+.48*(t.level-1)),rate:TYPES[t.type].rate/(1+.18*(t.level-1)),range:TYPES[t.type].range+12*(t.level-1)});
-export function create(training=false){return {version:15,phase:'plan',wave:0,hp:20,coins:180,towers:[],x:[[],[]],basis:[],cost:[[],[]],stock:[0,0],routes:[[],[]],best:null,search:24,temperature:10,cooling:.85,attempts:0,last:null,transportLast:null,time:0,enemies:[],queue:[],trucks:[],shots:[],events:[],kills:0,leaks:0,waveKills:0,waveLeaks:0,paused:false,speed:1,training,lesson:0,nextId:1};}
+export function create(training=false){return {version:16,phase:'plan',wave:0,hp:20,coins:180,towers:[],x:[[],[]],basis:[],cost:[[],[]],stock:[0,0],routes:[[],[]],best:null,search:24,temperature:10,cooling:.85,attempts:0,last:null,transportLast:null,time:0,enemies:[],queue:[],trucks:[],shots:[],events:[],kills:0,leaks:0,waveKills:0,waveLeaks:0,paused:false,speed:1,training,lesson:0,nextId:1};}
 export function tariffs(s){return [0,1].map(i=>s.towers.map(t=>{const p=PADS[t.pad];return Math.max(1,Math.round(dist(SOURCES[i],p)/100)+(s.wave>0&&(s.wave+i+t.pad)%4===0?5:0)+(s.wave===2&&i===0?3:0)+(s.wave===4&&i===1?4:0));}));}
 function treeBasis(x){const n=x[0].length,parent=Array.from({length:n+2},(_,i)=>i),basis=[];const root=i=>{while(parent[i]!==i)i=parent[i];return i;};const add=(i,j)=>{const a=root(i),b=root(j+2);if(a!==b){parent[a]=b;basis.push(i*n+j);}};x.forEach((row,i)=>row.forEach((q,j)=>{if(q)add(i,j);}));x.forEach((row,i)=>row.forEach((_,j)=>add(i,j)));return basis;}
 export function replan(s,reset=true){
@@ -47,7 +47,7 @@ export function sell(s,id){const t=s.towers.find(t=>t.id===id);if(s.phase!=='pla
 export function repair(s){if(s.phase!=='plan'||s.coins<30||s.hp>=20)return false;s.coins-=30;s.hp=Math.min(20,s.hp+4);return true;}
 export function supplyCost(s){return s.x.reduce((n,row,i)=>n+row.reduce((v,q,j)=>v+q*s.cost[i][j],0),0);}
 export function supplyInfo(s,i,j){
-  const n=s.towers.length,enter=i*n+j;if(!n||s.basis.includes(enter))return null;
+  const n=s.towers.length,enter=i*n+j;if(![0,1].includes(i)||!Number.isInteger(j)||j<0||j>=n||s.basis.includes(enter))return null;
   const adj=Array.from({length:n+2},()=>[]);for(const cell of s.basis){const a=Math.floor(cell/n),b=cell%n+2;adj[a].push([b,cell]);adj[b].push([a,cell]);}
   const prev=new Map(),queue=[i],seen=new Set(queue);for(let k=0;k<queue.length;k++)for(const [v,e] of adj[queue[k]])if(!seen.has(v)){seen.add(v);prev.set(v,[queue[k],e]);queue.push(v);}
   let v=j+2;const path=[];while(v!==i){const p=prev.get(v);if(!p)return null;path.push(p[1]);v=p[0];}path.reverse();
@@ -56,20 +56,28 @@ export function supplyInfo(s,i,j){
   return {i,j,enter,cycle,theta,delta,change:delta*theta};
 }
 export function pivot(s,i,j){
-  if(s.phase!=='plan')return null;const p=supplyInfo(s,i,j);if(!p||p.delta>=0)return null;
+  if(s.phase!=='plan')return null;const p=supplyInfo(s,i,j);if(!p)return null;
   const n=s.towers.length,before=supplyCost(s),loadingBefore=loadingTime(s),leave=Math.min(...p.cycle.filter(c=>c.sign<0&&s.x[Math.floor(c.cell/n)][c.cell%n]===p.theta).map(c=>c.cell));
   for(const c of p.cycle)s.x[Math.floor(c.cell/n)][c.cell%n]+=c.sign*p.theta;s.basis=s.basis.filter(c=>c!==leave);s.basis.push(p.enter);
   replan(s,false);s.transportLast={...p,before,after:supplyCost(s),loadingBefore,loadingAfter:loadingTime(s)};return s.transportLast;
 }
-export function leg(s,a,b,start){const d=dist(a,b),zone=(a[0]+b[0])/2>450,traffic=zone&&Math.sin(start*.38+s.wave*1.7)>0?1.65:1;return {from:a,to:b,start,end:start+d/120*traffic,traffic};}
-export const loadingTime=s=>2+2.5*supplyCost(s)/Math.max(1,s.stock[0]+s.stock[1]);
+export function leg(s,a,b,start){const d=dist(a,b),zone=(a[0]+b[0])/2>450,traffic=zone&&Math.sin(start*.38+s.wave*1.7)>0?1.65:1;return {from:a,to:b,start,end:start+d/240*traffic,traffic};}
+export const loadingTime=s=>1+1.15*supplyCost(s)/Math.max(1,s.stock[0]+s.stock[1]);
 export function trip(s,i,route=s.routes[i]){
   let time=loadingTime(s),from=SOURCES[i],value=0;const legs=[],deliveries=[];
   for(const id of [...route,0]){const tower=s.towers.find(t=>t.id===id),to=tower?PADS[tower.pad]:SOURCES[i],l=leg(s,from,to,time);legs.push(l);time=l.end;
-    if(tower){const j=s.towers.indexOf(tower),q=s.x[i][j];deliveries.push({id,time,quantity:q*3});value+=time*q*(tower.type==='gun'?1.3:1);time+=.35;}from=to;
+    if(tower){const j=s.towers.indexOf(tower),q=s.x[i][j];deliveries.push({id,time,quantity:q*2});value+=time*q*(tower.type==='gun'?1.3:1);time+=.2;}from=to;
   }return {legs,deliveries,time,value:value+time*.6};
 }
 export const routeValue=(s,routes=s.routes)=>routes.reduce((v,r,i)=>v+trip(s,i,r).value,0);
+export function setRoute(s,truck,route){
+  if(s.phase!=='plan'||![0,1].includes(truck)||!Array.isArray(route))return false;
+  const expected=s.towers.filter((_,j)=>s.x[truck][j]>0).map(t=>t.id);
+  if(route.length!==expected.length||new Set(route).size!==route.length||route.some(id=>!expected.includes(id)))return false;
+  const before=routeValue(s);if(!s.best)s.best={routes:clone(s.routes),value:before};
+  s.routes[truck]=[...route];const after=routeValue(s);if(after<s.best.value)s.best={routes:clone(s.routes),value:after};
+  s.last=null;s.routeLast={before,after};return true;
+}
 export function search(s,truck=0,pair=null){
   if(s.phase!=='plan'||s.search<=0||s.routes[truck].length<2)return null;
   const random=rng(2197+s.wave*557+s.attempts*149),routes=clone(s.routes),r=routes[truck];
@@ -102,4 +110,4 @@ function step(s,dt){
   if(s.hp<=0)s.phase='lost';else if(!s.queue.length&&!s.enemies.length){s.coins+=WAVES[s.wave].bonus;s.phase=s.wave===WAVES.length-1?'won':'result';}
 }
 export function tick(s,dt){if(s.phase!=='battle'||s.paused||!Number.isFinite(dt)||dt<=0)return;s.remainder=(s.remainder||0)+dt;while(s.remainder>=.025-1e-10&&s.phase==='battle'){s.remainder=Math.max(0,s.remainder-.025);step(s,.025);}}
-export function next(s){if(s.phase!=='result')return false;s.wave++;s.phase='plan';s.search=24;s.attempts=0;s.temperature=10;s.training=false;s.lesson=5;replan(s,false);return true;}
+export function next(s){if(s.phase!=='result')return false;s.wave++;s.phase='plan';s.shots=[];s.search=24;s.attempts=0;s.temperature=10;s.training=false;s.lesson=5;replan(s,false);return true;}
