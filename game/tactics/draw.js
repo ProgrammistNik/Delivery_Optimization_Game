@@ -1,4 +1,4 @@
-import {HOME,TARGETS,NAMES,ZONES,zoneAt} from './engine.js?v=0.11.0';
+import {HOME,TARGETS,NAMES,ZONES,zoneAt} from './engine.js?v=0.12.0';
 const C=['#ffb45c','#6bd3ed'];
 const TAU=Math.PI*2;
 let labelScale=1;
@@ -7,7 +7,7 @@ function path(c,ps,color,width,dash=[]){c.strokeStyle=color;c.lineWidth=width;c.
 function text(c,s,p,size=13,color='#d7e8e9'){c.font=`600 ${Math.max(14,size<=14?size*labelScale:size)}px Golos,sans-serif`;c.fillStyle=color;c.textAlign='center';c.fillText(s,...p);}
 function block(c,x,y,w,h){c.fillStyle='#77939c2a';c.fillRect(x+6,y+8,w,h);c.fillStyle='#2d4559';c.fillRect(x,y,w,h);c.fillStyle='#456078';c.fillRect(x,y,w,h-8);c.fillStyle='#7497a6';c.fillRect(x+7,y+6,w-14,4);}
 function supplyMap(c,s,clock,compact){
- const sources=[[160,170],[160,470]],destinations=[[840,170],[840,470]],labels=[[490,130],[420,305],[620,330],[490,510]];
+ const sources=[[160,170],[160,470]],destinations=[[840,170],[840,470]],labels=[[490,130],[410,280],[630,263],[490,510]];
  text(c,'ПОДВОЗ К ОТРЯДАМ',[500,48],compact?30:24,'#edf6ff');
  text(c,s.supplyLocked?'План отправлен: время вылета изменилось':'Выбирай направления в панели снабжения',[500,90],compact?24:16,'#bdcfdd');
  for(let id=0;id<4;id++){
@@ -17,8 +17,8 @@ function supplyMap(c,s,clock,compact){
   const [x,y]=labels[id];c.fillStyle='#122537';c.beginPath();c.roundRect(x-85,y-25,170,50,12);c.fill();
   text(c,`${selected?(k%2?'− ':'+ '):''}${q} × ${s.config.cost[i][j]}`,[x,y+7],compact?28:23,color);
  }
- sources.forEach((p,i)=>{circle(c,p,43,'#304d65');text(c,i?'Ю':'С',[p[0],p[1]+9],28);text(c,`${s.config.supply[i]} батарей`,[p[0],p[1]+80],compact?27:18);});
- destinations.forEach((p,j)=>{circle(c,p,43,C[j]);text(c,j?'Б':'А',[p[0],p[1]+9],28,'#152c40');text(c,`${s.config.demand[j]} батарей`,[p[0],p[1]+80],compact?27:18,C[j]);});
+ sources.forEach((p,i)=>{circle(c,p,43,'#304d65');text(c,i?'Южный':'Северный',[p[0],p[1]+9],compact?26:21);text(c,`${s.config.supply[i]} батарей`,[p[0],p[1]+80],compact?27:18);});
+ destinations.forEach((p,j)=>{circle(c,p,43,C[j]);text(c,j?'Бета':'Альфа',[p[0],p[1]+9],compact?26:21,'#152c40');text(c,`${s.config.demand[j]} батарей`,[p[0],p[1]+80],compact?27:18,C[j]);});
  text(c,s.supplyLocked?`Вылет: Альфа ${s.units[0].ready} с · Бета ${s.units[1].ready} с`:'Количество × тариф · зелёный + · оранжевый −',[500,610],compact?26:17,'#d7e8e9');
 }
 export function render(canvas,s,clock,menu){

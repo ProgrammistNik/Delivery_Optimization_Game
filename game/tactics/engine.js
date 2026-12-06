@@ -1,4 +1,4 @@
-import {pivot} from './supply.js?v=0.11.0';
+import {pivot} from './supply.js?v=0.12.0';
 import {accept} from '../solver/anneal.js';
 import {rng} from '../solver/model.js';
 export const copy=v=>structuredClone(v);
