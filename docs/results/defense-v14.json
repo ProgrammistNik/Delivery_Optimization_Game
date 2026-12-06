@@ -1,17 +1,38 @@
 {
   "date": "2026-12-06",
   "version": "0.14",
-  "unit_tests": {"command": "npm test", "passed": 64, "failed": 0},
+  "unit_tests": {
+    "command": "npm test",
+    "passed": 64,
+    "failed": 0
+  },
   "browser": "Chromium through visible UI controls, no injected game state",
-  "viewports": [[1280,720],[390,844]],
+  "viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      390,
+      844
+    ]
+  ],
   "victory": {
-    "wave_hp": [100,100,100],
+    "wave_hp": [
+      100,
+      100,
+      100
+    ],
     "tutorial": "manual supply, invalid theta 7 rejected, correct theta 6, two beta exchanges, cold rejection, warm acceptance, restore best, actual wave",
     "wave2": "theta 5; beta Port before the 9-second attack; alpha Radar first; three route exchanges",
     "wave3": "theta 6; three beta exchanges; alpha cold rejection then warm acceptance of Bridge/Radar and improvement Beacon/Bridge"
   },
   "failure": {
-    "wave_hp": [74,14,0],
+    "wave_hp": [
+      74,
+      14,
+      0
+    ],
     "cause": "unimproved routes in waves 1 and 2, improved beta but unimproved alpha in wave 3",
     "last_hit": "Radar attack at 25 s, delivery at 29.9 s, 14 HP lost",
     "retry": "restored wave 3 at 14 HP and initial preparation"
@@ -26,7 +47,8 @@
   "screenshots": [
     "docs/design/playtests-2026-12-06/defense-victory.jpg",
     "docs/design/playtests-2026-12-06/defense-mobile-training.jpg",
-    "docs/design/playtests-2026-12-06/defense-loss-mobile.jpg"
+    "docs/design/playtests-2026-12-06/defense-loss-mobile.jpg",
+    "docs/design/playtests-2026-12-06/defense-published.jpg"
   ],
   "limits": [
     "Short three-wave episode, not measured 30 minutes of distinct gameplay",
@@ -34,5 +56,11 @@
     "Responsive browser test, not a physical phone",
     "Two-by-two transportation example has one improving pivot",
     "The final local minimum demonstrates a failure of improving-only swaps from this state, not all greedy algorithms"
-  ]
+  ],
+  "publication": {
+    "url": "https://programmistnik.github.io/Delivery_Optimization_Game/game/",
+    "pages_commit": "c130359797cbbf42b48d63552bf79cd9793e9390",
+    "build": "built",
+    "live_check": "Tutorial completed through public UI with 100 HP, next wave opened, zero console errors or warnings"
+  }
 }
