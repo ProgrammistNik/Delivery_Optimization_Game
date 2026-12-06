@@ -76,5 +76,17 @@
     "Known manual solutions do not establish enjoyment",
     "No instructor acceptance confirmed"
   ],
-  "liveVerification": "pending publication"
+  "liveVerification": {
+    "url": "https://programmistnik.github.io/Delivery_Optimization_Game/game/",
+    "pagesCommit": "6ac1221b25665c3e305e214f62308d2b7d068aed",
+    "status": "built",
+    "checks": [
+      "new manual supply controls visible",
+      "cycle 3,2,0,1 and theta 6 accepted",
+      "cost 89 to 53; flight energy 51 to 87",
+      "ready times 8/2 to 1/11",
+      "no console errors or warnings"
+    ],
+    "fullPublicPlaythrough": false
+  }
 }
