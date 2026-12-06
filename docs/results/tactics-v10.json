@@ -47,5 +47,13 @@
     "Not a 30-minute release",
     "No proof that all alternative adaptive strategies fail",
     "Prepared 2x2 transport cycle, not arbitrary-basis construction"
-  ]
+  ],
+  "publication": {
+    "url": "https://programmistnik.github.io/Delivery_Optimization_Game/game/",
+    "sourceCommit": "c684600b3a616a2ff5a5f3715dda5ca332bbf056",
+    "pagesCommit": "1aa83750efe09154cddfba42d40b317b1b8e28f8",
+    "status": "built",
+    "liveCheck": "First operation won using UI; 6 rescued, 4.1725 energy; no console errors",
+    "export": "Downloaded intercept-result.json verified: won, mission 0, saved 6, two history entries"
+  }
 }
