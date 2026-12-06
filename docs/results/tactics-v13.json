@@ -1,0 +1,61 @@
+{
+  "version": "0.13.0",
+  "date": "2026-12-06",
+  "implementationCommit": "d27a1e5",
+  "pagesCommit": "5aff5f8dc0addc318752c9c2c9dc906e29156406",
+  "automated": {
+    "passed": 57,
+    "failed": 0,
+    "command": "npm test"
+  },
+  "browser": {
+    "local": {
+      "desktopTutorial": "won",
+      "mobileTutorial": "won",
+      "viewport": [
+        390,
+        844
+      ],
+      "contentWidth": 390,
+      "saved": 6,
+      "displayedEnergy": 43,
+      "displayedFlightSeconds": 36.3,
+      "coldRiskAttempt": "rejected",
+      "warmRiskAttempt": "accepted",
+      "warmProbability": 0.7086139185332347,
+      "attemptsRemaining": 4,
+      "invalidQuantity7": "rejected with explanation",
+      "quantity6": "accepted",
+      "enterKey": "passed",
+      "automaticFirstPickupPause": "passed",
+      "helpAndResume": "passed",
+      "startIndependentGame": "passed",
+      "independentFirstOperation": "won",
+      "nextOperation": "opened",
+      "skipTutorial": "passed",
+      "completionMarkAfterReload": "passed",
+      "consoleErrors": [],
+      "consoleWarnings": []
+    },
+    "public": {
+      "status": "verified",
+      "url": "https://programmistnik.github.io/Delivery_Optimization_Game/game/",
+      "pagesBuild": "built",
+      "fullTutorial": "won",
+      "saved": 6,
+      "displayedEnergy": 43,
+      "displayedFlightSeconds": 36.3,
+      "startIndependentGame": "passed",
+      "completionMark": "visible",
+      "consoleErrors": [],
+      "consoleWarnings": []
+    }
+  },
+  "limitations": [
+    "No independent novice playtest",
+    "Three-minute tutorial duration is an estimate",
+    "No physical phone check",
+    "No instructor acceptance",
+    "This change does not establish 30 minutes of content"
+  ]
+}
