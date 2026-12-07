@@ -156,17 +156,19 @@ line(g,[(325,85),(370,85)],arrow=False)
 line(g,[(325,130),(345,130),(345,205),(830,205),(830,165)],arrow=False)
 line(g,[(175,165),(175,265)],arrow=False)
 line(g,[(325,130),(345,130),(345,230),(770,230),(770,265)],arrow=False)
-g=diagram('10-uml-sequence','Рисунок 11. UML: расчёт и выдача результата',630)
-xs=[85,280,485,690,895]
+g=diagram('10-uml-sequence','Рисунок 11. UML: расчёт и выдача результата',660)
+xs=[100,300,500,700,900]
 for x,name in zip(xs,['Аналитик','CLI','Model','Transport','Anneal']):
-    box(g,x-75,25,150,55,name)
-    line(g,[(x,80),(x,605)],arrow=False,dashed=True)
-box(g,255,255,710,290,'',False,fill='#ffffff')
-label(g,800,270,'opt [данные корректны]',14)
-messages=[(0,1,110,'1. input.json, output.json'),(1,2,160,'2. validateScene(scene)'),(2,1,205,'3. допустимо / ошибка'),(1,3,295,'4. transport(supply, demand, cost)'),(3,1,337,'5. x, стоимость, журнал'),(1,4,375,'6. anneal(scene, x, options)'),(4,1,425,'7. routes, best, история'),(1,2,475,'8. evaluate + проверки'),(2,1,520,'9. score, нарушения'),(1,0,570,'10. JSON результата / ошибка')]
+    box(g,x-80,25,160,55,name)
+    line(g,[(x,80),(x,635)],arrow=False,dashed=True)
+box(g,255,265,710,320,'',False,fill='#ffffff')
+line(g,[(320,265),(320,292),(255,292)],arrow=False)
+label(g,287,283,'opt',14)
+label(g,475,283,'[данные корректны]',14)
+messages=[(0,1,115,'1. input.json, output.json'),(1,2,160,'2. validateScene(scene)'),(2,1,205,'3. допустимо / ошибка'),(1,3,330,'4. transport(supply, demand, cost)'),(3,1,375,'5. x, стоимость, журнал'),(1,4,420,'6. anneal(scene, x, options)'),(4,1,465,'7. routes, best, история'),(1,2,510,'8. evaluate + проверки'),(2,1,555,'9. score, нарушения'),(1,0,620,'10. JSON результата / ошибка')]
 for a,b,y,t in messages:
     line(g,[(xs[a],y),(xs[b],y)],t,(xs[a]+xs[b])/2,y-13,dashed=a>b)
-label(g,650,243,'[ошибка валидации: завершить, методы не вызывать]',14)
+label(g,680,242,'При ошибке: вернуть результат без вызова методов',14)
 g=diagram('11-uml-state','Рисунок 12. UML: жизненный цикл игровой сессии',470)
 box(g,45,180,210,90,'plan\nПодготовка')
 box(g,395,180,210,90,'battle\nСимуляция')
@@ -296,7 +298,7 @@ def fmt(s):
 
 def footer(c,doc):
     c.saveState();c.setFont('Golos',8);c.setFillColor(colors.HexColor('#637a87'))
-    c.drawString(44,27,'ПрИС • Последний рубеж • проект 1.0 • 07.12.2026')
+    c.drawString(44,27,'ПрИС • Последний рубеж • проект 1.1 • 07.12.2026')
     c.drawRightString(A4[0]-44,27,str(doc.page));c.restoreState()
 
 story=[]
