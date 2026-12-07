@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-07",
+  "baseline": "bed186d",
+  "node": "v26.4.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpu": "Apple M5 Pro",
+  "fixture": "app/data/small.json",
+  "runs": 30,
+  "warmup": 1,
+  "scope": "solveScene only, JSON read/write and exhaustive control excluded",
+  "medianMs": 7.871959000000004,
+  "p95Ms": 10.422042000000005,
+  "maxMs": 12.608958000000001,
+  "score": {
+    "supply": 53,
+    "ready": [
+      10,
+      30
+    ],
+    "travel": 24,
+    "time": 82.80000000000001,
+    "late": 1.2000000000000002,
+    "total": 161,
+    "max": 191,
+    "scenarios": [
+      {
+        "multiplier": 1,
+        "probability": 0.5,
+        "supply": 53,
+        "travel": 24,
+        "time": 72,
+        "late": 0,
+        "total": 149,
+        "details": [
+          {
+            "district": 0,
+            "vehicle": 0,
+            "load": 7,
+            "ready": 10,
+            "finish": 26,
+            "distance": 6,
+            "visits": [
+              {
+                "id": 1,
+                "arrival": 14,
+                "start": 14,
+                "late": 0
+              },
+              {
+                "id": 2,
+                "arrival": 18,
+                "start": 18,
+                "late": 0
+              }
+            ]
+          },
+          {
+            "district": 1,
+            "vehicle": 0,
+            "load": 7,
+            "ready": 30,
+            "finish": 46,
+            "distance": 6,
+            "visits": [
+              {
+                "id": 1,
+                "arrival": 34,
+                "start": 34,
+                "late": 0
+              },
+              {
+                "id": 2,
+                "arrival": 38,
+                "start": 38,
+                "late": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "multiplier": 1.5,
+        "probability": 0.3,
+        "supply": 53,
+        "travel": 24,
+        "time": 84,
+        "late": 0,
+        "total": 161,
+        "details": [
+          {
+            "district": 0,
+            "vehicle": 0,
+            "load": 7,
+            "ready": 10,
+            "finish": 32,
+            "distance": 6,
+            "visits": [
+              {
+                "id": 1,
+                "arrival": 16,
+                "start": 16,
+                "late": 0
+              },
+              {
+                "id": 2,
+                "arrival": 21,
+                "start": 21,
+                "late": 0
+              }
+            ]
+          },
+          {
+            "district": 1,
+            "vehicle": 0,
+            "load": 7,
+            "ready": 30,
+            "finish": 52,
+            "distance": 6,
+            "visits": [
+              {
+                "id": 1,
+                "arrival": 36,
+                "start": 36,
+                "late": 0
+              },
+              {
+                "id": 2,
+                "arrival": 41,
+                "start": 41,
+                "late": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "multiplier": 2.5,
+        "probability": 0.2,
+        "supply": 53,
+        "travel": 24,
+        "time": 108,
+        "late": 6,
+        "total": 191,
+        "details": [
+          {
+            "district": 0,
+            "vehicle": 0,
+            "load": 7,
+            "ready": 10,
+            "finish": 44,
+            "distance": 6,
+            "visits": [
+              {
+                "id": 1,
+                "arrival": 20,
+                "start": 20,
+                "late": 0
+              },
+              {
+                "id": 2,
+                "arrival": 27,
+                "start": 27,
+                "late": 2
+              }
+            ]
+          },
+          {
+            "district": 1,
+            "vehicle": 0,
+            "load": 7,
+            "ready": 30,
+            "finish": 64,
+            "distance": 6,
+            "visits": [
+              {
+                "id": 1,
+                "arrival": 40,
+                "start": 40,
+                "late": 0
+              },
+              {
+                "id": 2,
+                "arrival": 47,
+                "start": 47,
+                "late": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "supply": [],
+    "routes": []
+  }
+}

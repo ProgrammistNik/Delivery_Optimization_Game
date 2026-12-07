@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<title>Рисунок 2. AS-IS: контекст A-0</title>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#236e87"/></marker></defs>
+<rect x="330" y="130" width="340" height="100" fill="#eaf2f7" stroke="#17354a"/>
+<polyline points="20,180 330,180" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="670,180 980,180" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="500,55 500,130" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="500,315 500,230" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="500.0" y="152" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Провести учебную сессию</text>
+<text x="500.0" y="175" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">по оптимизации снабжения</text>
+<text x="500.0" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">A0</text>
+<rect x="82.842" y="144" width="154.316" height="19" fill="white"/>
+<text x="160" y="160" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">I1: учебный сценарий</text>
+<rect x="760.68" y="144" width="128.64" height="19" fill="white"/>
+<text x="825" y="160" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">O1: план и разбор</text>
+<rect x="392.07" y="19" width="215.86" height="19" fill="white"/>
+<text x="500" y="35" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">C1: модель и критерии оценки</text>
+<rect x="339.08" y="324" width="321.84000000000003" height="19" fill="white"/>
+<text x="500" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">M1: студент, преподаватель; бумага, таблицы</text>
+</svg>

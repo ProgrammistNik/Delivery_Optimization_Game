@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630">
+<title>Рисунок 11. UML: расчёт и выдача результата</title>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#236e87"/></marker></defs>
+<rect x="10" y="25" width="150" height="55" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="205" y="25" width="150" height="55" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="410" y="25" width="150" height="55" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="615" y="25" width="150" height="55" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="820" y="25" width="150" height="55" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="255" y="255" width="710" height="290" fill="#ffffff" stroke="#17354a"/>
+<polyline points="85,80 85,605" fill="none" stroke="#236e87" stroke-width="1.3" stroke-dasharray="5 4"/>
+<polyline points="280,80 280,605" fill="none" stroke="#236e87" stroke-width="1.3" stroke-dasharray="5 4"/>
+<polyline points="485,80 485,605" fill="none" stroke="#236e87" stroke-width="1.3" stroke-dasharray="5 4"/>
+<polyline points="690,80 690,605" fill="none" stroke="#236e87" stroke-width="1.3" stroke-dasharray="5 4"/>
+<polyline points="895,80 895,605" fill="none" stroke="#236e87" stroke-width="1.3" stroke-dasharray="5 4"/>
+<polyline points="85,110 280,110" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="280,160 485,160" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="485,205 280,205" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<polyline points="280,295 690,295" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="690,337 280,337" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<polyline points="280,375 895,375" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="895,425 280,425" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<polyline points="280,475 485,475" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="485,520 280,520" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<polyline points="280,570 85,570" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="85.0" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Аналитик</text>
+<text x="280.0" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">CLI</text>
+<text x="485.0" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Model</text>
+<text x="690.0" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Transport</text>
+<text x="895.0" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Anneal</text>
+<text x="610.0" y="277" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a"></text>
+<rect x="713.245" y="254" width="173.51" height="19" fill="white"/>
+<text x="800" y="270" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">opt [данные корректны]</text>
+<rect x="95.92699999999999" y="81" width="173.14600000000002" height="19" fill="white"/>
+<text x="182.5" y="97" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">1. input.json, output.json</text>
+<rect x="298.48900000000003" y="131" width="168.022" height="19" fill="white"/>
+<text x="382.5" y="147" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">2. validateScene(scene)</text>
+<rect x="301.1" y="176" width="162.8" height="19" fill="white"/>
+<text x="382.5" y="192" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">3. допустимо / ошибка</text>
+<rect x="364.96" y="266" width="240.08" height="19" fill="white"/>
+<text x="485.0" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">4. transport(supply, demand, cost)</text>
+<rect x="400.52" y="308" width="168.96" height="19" fill="white"/>
+<text x="485.0" y="324" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">5. x, стоимость, журнал</text>
+<rect x="491.379" y="346" width="192.242" height="19" fill="white"/>
+<text x="587.5" y="362" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">6. anneal(scene, x, options)</text>
+<rect x="504.35" y="396" width="166.3" height="19" fill="white"/>
+<text x="587.5" y="412" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">7. routes, best, история</text>
+<rect x="301.485" y="446" width="162.03" height="19" fill="white"/>
+<text x="382.5" y="462" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">8. evaluate + проверки</text>
+<rect x="310.34000000000003" y="491" width="144.32" height="19" fill="white"/>
+<text x="382.5" y="507" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">9. score, нарушения</text>
+<rect x="75.655" y="541" width="213.69" height="19" fill="white"/>
+<text x="182.5" y="557" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">10. JSON результата / ошибка</text>
+<rect x="460.83500000000004" y="227" width="378.33" height="19" fill="white"/>
+<text x="650" y="243" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">[ошибка валидации: завершить, методы не вызывать]</text>
+</svg>

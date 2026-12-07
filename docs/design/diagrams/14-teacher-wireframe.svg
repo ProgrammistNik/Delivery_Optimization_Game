@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<title>Рисунок 15. Макет преподавательского режима (проект)</title>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#236e87"/></marker></defs>
+<rect x="20" y="25" width="960" height="430" fill="#ffffff" stroke="#17354a" stroke-dasharray="6 4"/>
+<rect x="45" y="90" width="280" height="170" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="365" y="90" width="575" height="170" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="45" y="305" width="895" height="105" fill="#eaf2f7" stroke="#17354a"/>
+<text x="500.0" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a"></text>
+<text x="185.0" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Сценарий</text>
+<text x="185.0" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">seed: 42</text>
+<text x="185.0" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">склады: 2</text>
+<text x="185.0" y="181" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">волны: 6</text>
+<text x="185.0" y="204" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Подготовить задание</text>
+<text x="652.5" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Сравнение одного сценария</text>
+<text x="652.5" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">План игрока / алгоритм</text>
+<text x="652.5" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">C_sup; F_route; HP; простои</text>
+<text x="652.5" y="181" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Одинаковые башни, seed и бюджет</text>
+<text x="492.5" y="327" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Журнал действий и разбор</text>
+<text x="492.5" y="350" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Цикл: балансы, θ, Δ; отжиг: Δ, T, u, принятие</text>
+<text x="492.5" y="373" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Экспорт обезличенного JSON / локальный разбор</text>
+<rect x="233.9925" y="34" width="532.015" height="24" fill="white"/>
+<text x="500" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#17354a">ПРОЕКТ РАСШИРЕНИЯ. В версии 0.16 этого экрана нет.</text>
+</svg>

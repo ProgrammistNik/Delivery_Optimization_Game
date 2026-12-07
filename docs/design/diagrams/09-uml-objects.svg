@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<title>Рисунок 10. UML: снимок объектов плана</title>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#236e87"/></marker></defs>
+<rect x="25" y="35" width="300" height="130" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="370" y="35" width="260" height="130" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="695" y="35" width="280" height="130" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="25" y="265" width="430" height="115" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="565" y="265" width="410" height="115" fill="#eaf2f7" stroke="#17354a"/>
+<polyline points="325,85 370,85" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="325,130 345,130 345,205 830,205 830,165" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="175,165 175,265" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="325,130 345,130 345,230 770,230 770,265" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<text x="175.0" y="57" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a" text-decoration="underline">s: GameState</text>
+<text x="175.0" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">phase=plan; wave=0</text>
+<text x="175.0" y="103" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">hp=20; coins=68</text>
+<text x="175.0" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">version=16</text>
+<text x="500.0" y="57" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a" text-decoration="underline">t1: Tower</text>
+<text x="500.0" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">id=1; pad=0</text>
+<text x="500.0" y="103" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">type=gun; level=1</text>
+<text x="500.0" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">ammo=3</text>
+<text x="835.0" y="57" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a" text-decoration="underline">t2: Tower</text>
+<text x="835.0" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">id=2; pad=1</text>
+<text x="835.0" y="103" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">type=mortar; level=1</text>
+<text x="835.0" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">ammo=3</text>
+<text x="240.0" y="287" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a" text-decoration="underline">supply: SupplyPlan</text>
+<text x="240.0" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">stock=[4,3]; x=[[0,4],[3,0]]</text>
+<text x="240.0" y="333" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">basis=[1,2,0]; cost=[[4,5],[8,6]]</text>
+<text x="770.0" y="287" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a" text-decoration="underline">route: RoutePlan</text>
+<text x="770.0" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">routes=[[2],[1]]</text>
+<text x="770.0" y="333" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">search=24; temperature=10</text>
+</svg>

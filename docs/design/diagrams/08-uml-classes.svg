@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<title>Рисунок 9. UML: модель классов предметной области</title>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#236e87"/></marker></defs>
+<rect x="350" y="30" width="300" height="120" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="20" y="240" width="280" height="120" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="360" y="240" width="280" height="120" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="700" y="240" width="280" height="120" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="350" y="460" width="300" height="105" fill="#eaf2f7" stroke="#17354a"/>
+<polyline points="410,150 410,185 160,185 160,240" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="500,150 500,240" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="590,150 590,205 840,205 840,240" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="650,90 990,90 990,512 650,512" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="350,61 650,61" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="20,271 300,271" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="360,271 640,271" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="700,271 980,271" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<polyline points="350,491 650,491" fill="none" stroke="#236e87" stroke-width="1.3"/>
+<text x="500.0" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">GameState</text>
+<text x="500.0" y="75" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">phase: Phase; wave: int</text>
+<text x="500.0" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">hp: number; coins: number</text>
+<text x="500.0" y="121" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">towers: Tower[0..12]</text>
+<text x="160.0" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">SupplyPlan</text>
+<text x="160.0" y="285" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">x: int[2][N]; basis: int[]</text>
+<text x="160.0" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">cost: number[2][N]</text>
+<text x="160.0" y="331" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">stock: int[2]</text>
+<text x="500.0" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Tower</text>
+<text x="500.0" y="285" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">id: int; pad: 0..11</text>
+<text x="500.0" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">type: gun | mortar | frost</text>
+<text x="500.0" y="331" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">level: 1..3; ammo: number</text>
+<text x="840.0" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">RoutePlan</text>
+<text x="840.0" y="285" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">routes: TowerId[2][]</text>
+<text x="840.0" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">best: Snapshot?</text>
+<text x="840.0" y="331" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">search: int; temperature: number</text>
+<text x="500.0" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">WaveResult</text>
+<text x="500.0" y="505" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">phase: result | won | lost</text>
+<text x="500.0" y="528" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">waveKills: int; waveLeaks: int</text>
+<text x="500.0" y="551" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">hp: number</text>
+<rect x="673.605" y="64" width="12.79" height="19" fill="white"/>
+<text x="680" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">1</text>
+<rect x="665.065" y="484" width="29.87" height="19" fill="white"/>
+<text x="680" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">0..1</text>
+<rect x="383.605" y="154" width="12.79" height="19" fill="white"/>
+<text x="390" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">1</text>
+<rect x="173.605" y="214" width="12.79" height="19" fill="white"/>
+<text x="180" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">1</text>
+<rect x="513.605" y="154" width="12.79" height="19" fill="white"/>
+<text x="520" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">1</text>
+<rect x="511.005" y="214" width="37.99" height="19" fill="white"/>
+<text x="530" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">0..12</text>
+<rect x="603.605" y="154" width="12.79" height="19" fill="white"/>
+<text x="610" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">1</text>
+<rect x="853.605" y="214" width="12.79" height="19" fill="white"/>
+<text x="860" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">1</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<title>Рисунок 5. TO-BE: декомпозиция A0</title>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#236e87"/></marker></defs>
+<rect x="65" y="110" width="185" height="75" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="290" y="200" width="185" height="75" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="515" y="290" width="185" height="75" fill="#eaf2f7" stroke="#17354a"/>
+<rect x="740" y="380" width="185" height="75" fill="#eaf2f7" stroke="#17354a"/>
+<polyline points="157,65 157,110" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="157,550 157,185" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="250,147 270,147 270,237 290,237" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="382,65 382,200" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="382,550 382,275" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="475,237 495,237 495,327 515,327" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="607,65 607,290" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="607,550 607,365" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="700,327 720,327 720,417 740,417" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="832,65 832,380" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="832,550 832,455" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="15,147 65,147" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="925,417 985,417" fill="none" stroke="#236e87" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="157.5" y="132" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Подготовить</text>
+<text x="157.5" y="155" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">условия</text>
+<text x="157.5" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">A1</text>
+<text x="382.5" y="222" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Составить</text>
+<text x="382.5" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">план</text>
+<text x="382.5" y="268" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">A2</text>
+<text x="607.5" y="312" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Проверить</text>
+<text x="607.5" y="335" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">результат</text>
+<text x="607.5" y="358" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">A3</text>
+<text x="832.5" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">Разобрать</text>
+<text x="832.5" y="425" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">решение</text>
+<text x="832.5" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#17354a">A4</text>
+<rect x="140.35" y="39" width="33.3" height="19" fill="white"/>
+<text x="157" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">C1.1</text>
+<rect x="139.09" y="556" width="35.82" height="19" fill="white"/>
+<text x="157" y="572" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">M1.1</text>
+<rect x="255.77249999999998" y="164" width="58.455000000000005" height="18" fill="white"/>
+<text x="285" y="179" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#17354a">условия</text>
+<rect x="364.685" y="39" width="34.629999999999995" height="19" fill="white"/>
+<text x="382" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">C1.2</text>
+<rect x="363.425" y="556" width="37.150000000000006" height="19" fill="white"/>
+<text x="382" y="572" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">M1.2</text>
+<rect x="491.66" y="254" width="36.68000000000001" height="18" fill="white"/>
+<text x="510" y="269" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#17354a">план</text>
+<rect x="589.65" y="39" width="34.7" height="19" fill="white"/>
+<text x="607" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">C1.3</text>
+<rect x="588.39" y="556" width="37.22" height="19" fill="white"/>
+<text x="607" y="572" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">M1.3</text>
+<rect x="699.9225" y="344" width="70.155" height="18" fill="white"/>
+<text x="735" y="359" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#17354a">результат</text>
+<rect x="814.475" y="39" width="35.05" height="19" fill="white"/>
+<text x="832" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">C1.4</text>
+<rect x="813.215" y="556" width="37.57" height="19" fill="white"/>
+<text x="832" y="572" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">M1.4</text>
+<rect x="6.407" y="109" width="17.186" height="19" fill="white"/>
+<text x="15" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">I1</text>
+<rect x="950.425" y="381" width="23.150000000000002" height="19" fill="white"/>
+<text x="962" y="397" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">O1</text>
+<rect x="224.52800000000002" y="17" width="550.944" height="21" fill="white"/>
+<text x="500" y="35" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#17354a">A0: декомпозиция A-0. Общие границы I1 / O1 / C1 / M1 сохраняются.</text>
+<rect x="262.5875" y="568" width="474.825" height="20" fill="white"/>
+<text x="500" y="585" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#17354a">C1.1: задание; C1.2: ограничения; C1.3: критерии; C1.4: рубрика</text>
+<rect x="278.355" y="598" width="443.29" height="19" fill="white"/>
+<text x="500" y="614" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354a">M1: преподаватель; студент + ИС; ИС; студент + преподаватель</text>
+</svg>
